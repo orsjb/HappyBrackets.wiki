@@ -2,6 +2,8 @@ Welcome to the HappyBrackets wiki!
 
 # TODOs #
 
+Setup TODOs as issues in Github. (Then you can put descriptions/instructions/comments there as well). 
+
 Set up all dependencies via Maven.
  * NetUtil is here http://search.maven.org/#search%7Cga%7C1%7Cnetutil
  * Pi4J is here http://pi4j.com/download.html#Maven_Repository
@@ -22,5 +24,9 @@ Set up HappyBracketsController as a JFX panel that can be loaded by other apps, 
 Get continuous compile working with HappyBracketsController.
 
 Resolve other issues with live compiling / sending code from inside IntelliJ.
+
+Set of good examples written for MOOC
+
+Write driver for sense hat (based on python code). Or wait till one comes out. 
 
 Documentation.
