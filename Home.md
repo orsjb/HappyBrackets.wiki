@@ -7,6 +7,10 @@ Set up all dependencies via Maven.
  * Pi4J is here http://pi4j.com/download.html#Maven_Repository
  * Put Beads on Maven.
 
+Fix build scripts.
+
+Test on Pi.
+
 Consolidate various networkings things going on.
 
 Set up IntellJ plugin example.
