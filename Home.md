@@ -11,7 +11,9 @@ Fix build scripts.
 
 Test on Pi.
 
-Consolidate various networkings things going on.
+Consolidate various networking code: we are split between several low and high-level network process which could probably be much cleaned up.
+
+Further work on synch code and timing event management code.
 
 Set up IntellJ plugin example.
 
@@ -21,5 +23,4 @@ Get continuous compile working with HappyBracketsController.
 
 Resolve other issues with live compiling / sending code from inside IntelliJ.
 
-Consider send-source-code option.
-
+Documentation.
