@@ -1,5 +1,7 @@
 Welcome to the HappyBrackets wiki!
 
+[FAQ]
+
 # TODOs #
 
 Setup TODOs as issues in Github. (Then you can put descriptions/instructions/comments there as well). 
