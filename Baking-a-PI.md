@@ -1,4 +1,16 @@
-Preliminary notes on setting up a HappyBrackets Raspberry PI 2 on Raspbain-jessie-lite-2016-05-10 via Windows 7
+#Key elements to setting up HappyBrackets on Pi
+
+From a clean disk image, you will want to get the following stuff set up on your device:
+* zeroconf
+* wifi setup
+* I2C setup
+* auto login, auto run and hostname auto-configuration scripts
+* HappyBrackets folder, located at /home/pi/HappyBrackets, containing
+  * lib/HB.jar
+  * run.sh script
+  * data directory, containing audio directory
+
+#Preliminary notes on setting up a HappyBrackets Raspberry PI 2 on Raspbain-jessie-lite-2016-05-10 via Windows 7
 
 you can try using this [guide] (https://www.raspberrypi.org/documentation/installation/installing-images/windows.md) or as an alternative (which will allow you to edit the file system) you can use the follwing Ubuntu VM setup instructions:
 1. Set up an Ubuntu VM
