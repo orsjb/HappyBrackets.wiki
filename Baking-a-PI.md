@@ -1,4 +1,4 @@
-#Key elements to setting up HappyBrackets on Pi
+# Key elements to setting up HappyBrackets on Pi
 
 From a clean disk image, you will want to get the following stuff set up on your device:
 * zeroconf
@@ -6,11 +6,24 @@ From a clean disk image, you will want to get the following stuff set up on your
 * I2C setup
 * auto login, auto run and hostname auto-configuration scripts
 * HappyBrackets folder, located at /home/pi/HappyBrackets, containing
+  * config directory and required config files
   * lib/HB.jar
   * run.sh script
   * data directory, containing audio directory
 
-#Preliminary notes on setting up a HappyBrackets Raspberry PI 2 on Raspbain-jessie-lite-2016-05-10 via Windows 7
+# Proposed process for managing / maintaining the Pi
+
+To be completed.
+
+For updating new versions of HB onto the Pi, a simple shell script that pushes a new HB.jar to the Pi. Other shell scripts can be used to push other key files to the Pi. Main key files include revised run.sh script, change this if you want to change the run parameters or have a composition load automatically, and audio files (place in data/audio).
+We will aim to allow the IntelliJ plugin to have the functionality for users to:
+* set their device’s wifi set up
+* set their device’s login details
+* send updates of HB.jar
+* send files, including audio and data files, as well as possibly additional jar libraries if needed to the device.
+Where this hasn't been implemented in IntelliJ plugin, we will simply use shell scripts.
+
+# Preliminary notes on setting up a HappyBrackets Raspberry PI 2 on Raspbain-jessie-lite-2016-05-10 via Windows 7
 
 you can try using this [guide] (https://www.raspberrypi.org/documentation/installation/installing-images/windows.md) or as an alternative (which will allow you to edit the file system) you can use the follwing Ubuntu VM setup instructions:
 1. Set up an Ubuntu VM
@@ -54,5 +67,4 @@ you can try using this [guide] (https://www.raspberrypi.org/documentation/instal
 3. Insert the SD card into your PI and you're ready to power on! (Make sure you have enough power, some USB ports may not supply enough. Use a GPO charger for best results.)
 
     
-
 
