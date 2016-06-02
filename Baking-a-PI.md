@@ -1,6 +1,7 @@
 # Key elements to setting up HappyBrackets on Pi
 
 From a clean disk image, you will want to get the following stuff set up on your device:
+* correct audio configuration, overclocking, other key settings
 * zeroconf
 * wifi setup
 * I2C setup
