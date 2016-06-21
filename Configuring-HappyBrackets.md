@@ -14,9 +14,6 @@ known_devices
 We can ignore ```known_devices```, the two files we are interested in are ```controller-config.json.default``` and ```device-config.json.default```. **Do not change these!**
 Instead create a new file named ```controller-config.json``` or ```device-config.json``` these new files will automatically be used if they exist.
 
-## Devices and device configuration ##
-A HappyBrackets device will use the device configuration from the HappyBrackets controller. When a device connects to a controller it requests the controllers device configuration file. The Controller happily furnishes the device with it's configuration file so everyone can be configured the same way :)
-
 ## Editing your configuration files ##
 As you may have guessed from the file extension HappyBrackets employs the common JSON format for it's configuration files.
 HappyBrackets may have trouble starting if there are syntax errors in your JSON, so use a JSON editing plugin in your IDE to edit these (Intellij should prompt you to install this the first time you open a .json file). If you are doing this outside of an IDE you can copy and paste the JSON into an online JSON linting tool to make sure there aren't any errors.
