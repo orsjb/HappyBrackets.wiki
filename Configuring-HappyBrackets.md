@@ -1,7 +1,7 @@
 #Configuring HappyBrackets#
 *AKA making your brackets smile*
 
-HappyBrackets does it's best to have sensible defaults for much of it's configuration. Some days though these defaults may not be quite right. Fear not for you can change them with configuration files :)
+HappyBrackets does it's best to have sensible defaults for much of it's configuration. Some days these defaults may not be quite right. Fear not for you can change them with configuration files :)
 
 To change the configuration of HappyBrackets simply add your configuration file to the directory ```config``` in the HappyBrackets directory (HappyBrackets/config from the root of the git repo).
 If you look in this directory you should find some files already present:
@@ -71,21 +71,18 @@ These common parameters are configurable but they must be matching in both your 
     "polyLimit":   4
 }
 ```
-* ```useHostname``` if ```true``` the device will broadcast a nice name to the controller. For compatibility with non-zeroconf enabled systems you can disable this option by setting it to ```false```. If it is false the device will identify itself with an IPv4 address to the controller.
+* ```useHostname``` if ```true``` the device will broadcast a nice name to the controller. For compatibility with non-zeroconf enabled systems (This is a common issue if you are running Windows) you can disable this option by setting it to ```false```. If it is false the device will identify itself with an IPv4 address to the controller.
 
 * ```polyLimit``` controls the maximum number of sounds which may be generated at any given time. This option provides a mechanism for controlling the the performance impact of a composition, ensuring a glitch free playback.
 
 ## Controller Configuration ##
 ```json
 {
-  "useHostname":      true,
   "compositionsPath": "compositions",
   "configDir":        "config",
   "workingDir":       "."
 }
 ```
-
-* ```useHostname``` if ```true``` the controller will broadcast a nice name to the device. For compatibility with non-zeroconf enabled systems you can disable this option by setting it to ```false```. If it is false the device will identify itself with an IPv4 address to the controller.
 
 * ``` compositionsPath``` The path to your compositions directory
 * ``` configDir``` The path to you config directory
