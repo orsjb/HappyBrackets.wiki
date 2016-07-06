@@ -1,1 +1,1 @@
-my sidebar
+[Developer Area]
