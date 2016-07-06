@@ -1,1 +1,1 @@
-[Developer Area]
+[[FAQ]]
