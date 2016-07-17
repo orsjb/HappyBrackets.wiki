@@ -2,18 +2,18 @@
 
 ## Fields of HB
 
-hb.store
-hb.ac
-hb.pl
-hb.clock
-hb.masterGainEnv
-hb.clockInterval
-hb.sensors
-hb.share
-hb.rng
-hb.controller
-hb.broadcast
-hb.synch
+* hb.store
+* hb.ac
+* hb.pl
+* hb.clock
+* hb.masterGainEnv
+* hb.clockInterval
+* hb.sensors
+* hb.share
+* hb.rng
+* hb.controller
+* hb.broadcast
+* hb.synch
 
 ## Memory storage, persistence and dynamic loading
 
