@@ -8,4 +8,5 @@
 **Developer Area:** If you are developing or hacking under the hood HappyBrackets.
 * [[Gradle Build Notes]]
 * [[Advanced Raspberry Pi]]
+* [[Roadmap]]
 * [[Developer FAQ]]
