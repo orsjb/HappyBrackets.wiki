@@ -3,8 +3,8 @@ The Gradle build file in this project has a "bundle" task which will build a zip
 * A Readme.
 * A "HappyBrackets Project" folder. The purpose of this IntelliJ project is for users to create their own HB compositions. It contains:
     * IntelliJ project file, all set up and ready to go, including autocompile of all classes to build dir, and ability to bundle your new classes into a jar (so that you can set them to autorun on the device if you want)
-* libs/ containing HB.jar (which includes all dependencies and a docs folder with docs for all libraries and dependencies
-* src/ examples, tutorials and your new compositions (but NOT all of the source code and test code from the main project)
+    * libs/ containing HB.jar (which includes all dependencies and a docs folder with docs for all libraries and dependencies
+    * src/ examples, tutorials and your new compositions (but NOT all of the source code and test code from the main project)
     * data dir containing audio and nylon guitar audio samples
 * The file "HappyBrackets_IntelliJ_Plugin.zip", which can be imported as a plugin into IntelliJ.
 * A "Device" folder. The purpose of this folder is to maintain one or more 'mirrors' of anything you want to be set up on your devices, including any audio files, additional classes, custom scripts, and also the latest HB.jar, in case this is updated. It contains:
