@@ -16,4 +16,5 @@ Flash this onto a blank SD card using the instructions provided by Raspberry Pi 
 ###Option 2
 
 From an existing Linux installation (Debian flavour, works on the Raspberry Pi with Raspbian), ensure you have an internet connection, then run the following command at the commandline:
+
 `wget --no-check-certificate -N https://raw.githubusercontent.com/orsjb/HappyBrackets/master/DeviceSetup/setup-image.sh`
