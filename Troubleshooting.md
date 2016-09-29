@@ -1,6 +1,8 @@
-### My device is on but I can't see it in the HappyBrackets plugin.
+### My device is on and I think it is connected to the network but I can't see it in the HappyBrackets plugin.
 
-If you are on a Mac or Windows/Linux machine which has zeroconf, then the first thing to check is if your device is actually appearing on the network. 
+First quick check: make sure you have your computer connected to the correct WiFi network, and *not* connected to any other wired networks. Then restart IntelliJ and reopen the plugin. Also restart the device.
+
+If you are on a Mac or Windows/Linux machine which has zeroconf, then the first thing to check is if your device is actually appearing on the network. On a Mac you can look under Network (from the Go menu). The device name will be something like hb-0a959c1b3c59. If you can't see it, you can also try to log into your WiFi router and see if it has a connection to your device (instructions vary for different routers, but try entering 192.168.1.1 in a browser window, this will often open up a control panel for your router). If you can't see the device at all then you should go back to the instructions for connecting the device to the correct WiFi network. If you can see the device, then you should follow the instructions below for debugging HappyBrackets on the device. 
 
 ### My device is not making any sound.
 
