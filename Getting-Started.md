@@ -40,13 +40,19 @@ This will give you an editor that allows you to edit your network interfaces con
 > auto lo
 
 > iface lo inet loopback
+>
 > iface eth0 inet dhcp
-
+> 
+> 
 > allow-hotplug wlan0
+> 
 > auto wlan0
-
+>
+>
 > iface wlan0 inet dhcp
+>
 >         wpa-ssid "PINet"
+>
 >         wpa-psk "happybrackets"
 
 
