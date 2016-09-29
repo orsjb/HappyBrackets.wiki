@@ -8,10 +8,6 @@ If you are on a Mac or Windows/Linux machine which has zeroconf, then the first 
 
 The device should make 3 bleeps when it has booted up. This can take a minute or longer, so give it plenty of time. If there is no sound, check your speakers or headphones work (plug them into something else). If still no sound, follow the instructions below for logging into and checking the error output on the device.
 
-### My device is connected but I can't run any of the code examples.
-
-TODO.
-
 ### I can't run a specific piece of code.
 
 By this you mean: I can run one of the example pieces of code, and I can hear sound (if not see above), but I can't run *this specific* bit of code. It's time to get debugging. 
