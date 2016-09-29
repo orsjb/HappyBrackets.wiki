@@ -9,7 +9,7 @@
 
 ###Option 1
 
-Download our readymade disk image here [link needed] (8GB image). 
+Download our readymade disk image here (*link needed*) (8GB image). 
 
 Flash this onto a blank SD card using the instructions provided by Raspberry Pi here https://www.raspberrypi.org/documentation/installation/installing-images/. 
 
