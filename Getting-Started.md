@@ -15,7 +15,7 @@ Flash this onto a blank SD card using the instructions provided by Raspberry Pi 
 
 ## Option 2
 
-From an existing Linux installation (Debian flavour, works on the Raspberry Pi with Raspbian), ensure you have an internet connection, then run the following two commands at the commandline:
+From an existing Linux installation (Debian flavour, works on the Raspberry Pi with Raspbian and [NOOBS](https://www.raspberrypi.org/documentation/installation/noobs.md), which is a bit easier to flash to a disk), ensure you have an internet connection, then run the following two commands at the commandline:
 
 `wget --no-check-certificate -N https://raw.githubusercontent.com/orsjb/HappyBrackets/master/DeviceSetup/setup-image.sh`
 
