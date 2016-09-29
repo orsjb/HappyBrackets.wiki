@@ -29,10 +29,12 @@ So you want to tell the device which network you want it to connect to. To speak
 
 ### Connecting to the device via ethernet
 
-TODO
+This assumes you have a standard home WiFi router, or similar, with one or more ethernet sockets on it. Plug your device into your router via ethernet. Make sure your computer is connected to the router over WiFi or ethernet. If you are on a Mac or Windows/Linux machine that has zeroconf (bonjour) set up then your device should appear under Network. The device name will be something like "hb-0ab69495fe15". To remotely log into the device, open a terminal window (Mac/Linux) and type `ssh pi@hb-0ab69495fe15.local`. When prompted for a password, enter raspberry. You should then be logged into the device.
 
 ### Changing the WiFi configuration
 
+If you are editing the settings directly, using a screen and keyboard, log in when prompted with username pi and password raspberry.
+ 
 Once you are logged into the device, type `sudo pico /etc/network/interfaces`.
 
 This will give you an editor that allows you to edit your network interfaces configuration. The file should look like this:
@@ -45,12 +47,12 @@ This will give you an editor that allows you to edit your network interfaces con
     allow-hotplug wlan0 
     auto wlan0
    
-     iface wlan0 inet dhcp
+    iface wlan0 inet dhcp
          wpa-ssid "PINet"
          wpa-psk "happybrackets"
 
 
-You can then edit the entires for wpa-ssid and wpa-psk accordingly. To save your changes, enter `control-x`, then press 'y' to confirm, and hit return.
+You can then edit the entires for wpa-ssid and wpa-psk accordingly. To save your changes, enter `control-x`, then press 'y' to confirm, and hit return. Restart the device without any wired network connection.
 
 ## Option 2
 
