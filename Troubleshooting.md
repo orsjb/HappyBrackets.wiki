@@ -2,7 +2,7 @@
 
 First quick check: make sure you have your computer connected to the correct WiFi network, and *not* connected to any other wired networks. Then restart IntelliJ and reopen the plugin. Also restart the device.
 
-If you are on a Mac or Windows/Linux machine which has zeroconf, then the first thing to check is if your device is actually appearing on the network. On a Mac you can look under Network (from the Go menu). The device name will be something like hb-0a959c1b3c59. If you can't see it, you can also try to log into your WiFi router and see if it has a connection to your device (instructions vary for different routers, but try entering 192.168.1.1 in a browser window, this will often open up a control panel for your router). If you can't see the device at all then you should go back to the instructions for connecting the device to the correct WiFi network. If you can see the device, then you should follow the instructions below for checking the error output on the device. 
+If you are on a Mac or Windows/Linux machine which has zeroconf, then the first thing to check is if your device is actually appearing on the network. On a Mac you can look under Network (from the Go menu). The device name will be something like hb-0a959c1b3c59. If you can't see it, you can also try to log into your WiFi router and see if it has a connection to your device (instructions vary for different routers, but try entering 192.168.1.1 in a browser window, this will often open up a control panel for your router). This will give you the device's name and also its IP address. If you can't see the device at all then you should go back to the instructions for connecting the device to the correct WiFi network. If you can see the device, then you should follow the instructions below for checking the error output on the device. 
 
 ### My device is not making any sound.
 
@@ -18,4 +18,8 @@ By this you mean: I can run one of the example pieces of code, and I can hear so
 
 ### Logging in and checking the error output.
 
-TODO.
+This assumes you know your device's name or IP address. See above. 
+
+To remotely log into your device, call `ssh pi@hb-0a959c1b3c59.local`. The bit hb-0a959c1b3c59 will be different for your device. If you know the device's IP address, but not its name, try `ssh pi@192.168.1.3`, replacing 192.168.1.3 with the devices' IP address. (If you're really stumped finding the device on the network you could try 192.168.1.x, where x is 1, then 2, then 3, then 4, etc.). The password is raspberry.
+
+OK. Hopefully you're logged in now. Call `sudo killall java`. This means that if java is running (it should be) then you will kill it. Then call `cd HappyBrackets`. This moves you into the HappyBrackets directory (if there is no directory then you don't have HappyBrackets installed. Then call `java -jar HB.jar`. This will re-run the HappyBrackets device program and keep it running in the terminal window. The output here will tell you a bit about what is going on. You may need to post this output to the forum to get help.
