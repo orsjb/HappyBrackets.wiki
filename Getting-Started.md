@@ -37,18 +37,18 @@ Once you are logged into the device, type `sudo pico /etc/network/interfaces`.
 
 This will give you an editor that allows you to edit your network interfaces configuration. The file should look like this:
 
-`auto lo
+> auto lo
 
-iface lo inet loopback
-iface eth0 inet dhcp
+> iface lo inet loopback
+> iface eth0 inet dhcp
 
-allow-hotplug wlan0
-auto wlan0
+> allow-hotplug wlan0
+> auto wlan0
 
-iface wlan0 inet dhcp
-        wpa-ssid "PINet"
-        wpa-psk "happybrackets"
-`
+> iface wlan0 inet dhcp
+>         wpa-ssid "PINet"
+>         wpa-psk "happybrackets"
+
 
 You can then edit the entires for wpa-ssid and wpa-psk accordingly. To save your changes, enter `control-x`, then press 'y' to confirm, and hit return.
 
