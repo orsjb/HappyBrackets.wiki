@@ -5,7 +5,6 @@
 * [[User FAQ]]
 
 **Developer Area:** If you are developing or hacking HappyBrackets under the hood.
-* [[Gradle Build Notes]]
-* [[Advanced Raspberry Pi]]
+* [[Project Structure and Dev Notes]]
 * [[Roadmap]]
 * [[Developer FAQ]]
