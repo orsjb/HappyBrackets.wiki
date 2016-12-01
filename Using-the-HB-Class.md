@@ -2,14 +2,14 @@
 
 ## Fields of HB
 
-* hb.store
-* hb.ac
-* hb.pl
-* hb.clock
-* hb.masterGainEnv
-* hb.clockInterval
-* hb.sensors
-* hb.share
+* hb.store: a hashtable that can be use to store persistent object.
+* hb.ac: the AudioContext.
+* hb.pl: the PolyLimit object to limit polyphony, used with the hb.sound() method.
+* hb.clock: a master Clock object.
+* hb.masterGainEnv: an Envelope for controlling the master Gain.
+* hb.clockInterval: an Envelope for controlling the master Clock interval.
+* hb.sensors: a class that manages all sensor interaction.
+* hb.share: 
 * hb.rng
 * hb.controller
 * hb.broadcast
