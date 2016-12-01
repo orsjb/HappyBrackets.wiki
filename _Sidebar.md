@@ -2,6 +2,7 @@
 * [[Getting Started]]
 * [[What's in the Project Download]]
 * [[Troubleshooting]]
+* [[Using the HB Class]]
 * [[User FAQ]]
 
 **Developer Area:** If you are developing or hacking HappyBrackets under the hood.
