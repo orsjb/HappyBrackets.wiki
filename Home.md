@@ -1,1 +1,1 @@
-Welcome to the HappyBrackets wiki! See menu items on the right >>>>
+Welcome to the HappyBrackets wiki! You probably want to head to [[Getting Started]]. Or see other menu items on the right >>>>
