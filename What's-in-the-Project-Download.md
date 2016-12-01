@@ -2,7 +2,7 @@
 
 ###_README.txt
 
-A readme file for you to read. Say some similar stuff to this.
+A readme file for you to read. Says some similar stuff to this.
 
 ###Device /
 
