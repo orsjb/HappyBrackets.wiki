@@ -59,6 +59,17 @@ The common parameters and their defaults are:
 ```
 These common parameters are configurable but they must be matching in both your device and controller configuration files.
 
+* ```multicastAddr```: address on which multicast/broadcast messages are sent.
+* ```broadcastPort```: port on which multicast/broadcast messages are sent.
+* ```statusFromDevicePort```: port on which device status messages are sent.
+* ```clockSynchPort```: port on which synchronisation messages are sent.
+* ```codeToDevicePort```: port on which code is sent to device.
+* ```controlToDevicePort```: port on which control messages are sent to device.
+* ```controllerDiscoveryPort```: port on which controller advertises its presence.
+* ```controllerHTTPPort```: port on which HTTP operates.
+* ```aliveInterval```: interval between heartbeat messages from device.
+* ```useHostname```: attempt to resolve hostnames rather than use IP addresses (better on Mac/Linux, worse on Windows).
+
 Note on ```useHostname```: if ```true``` the device will broadcast a nice name to the controller. For compatibility with non-zeroconf enabled systems (This is a common issue if you are running Windows) you can disable this option by setting it to ```false```. If it is false the device will identify itself with an IPv4 address to the controller.
 
 ## Device Configuration ##
