@@ -1,10 +1,12 @@
 # Structure
 
-The git repo contains two IntelliJ projects. HappyBrackets is the core project, managed by Gradle. The IntelliJ Plugin project simply adds the functionality of an IntelliJ plugin. HappyBrackets has a number of jar dependencies managed through Gradle, including the Beads project (github.com/orsjb/beads) which is in active development along with this project. The IntelliJ plugin project depends directly on the HappyBrackets project, via an IntelliJ config.
+The git repo contains two main IntelliJ projects, a Distribution folder (which contains the HappyBrackets Developer Kit - go to [[What's in the Developer Kit Download]] for more info) and a DeviceSetup folder containing some scripts and configuration files for the device setup. HappyBrackets is the core project, and is managed by Gradle. The IntelliJ Plugin project simply adds the functionality of an IntelliJ plugin, and depends on the HappyBrackets project in turn. HappyBrackets has a number of jar dependencies managed through Gradle, including the Beads project (github.com/orsjb/beads) which is in active development along with this project. The IntelliJ plugin project depends directly on the HappyBrackets project, via an IntelliJ config.
+
+NOTE: A source of confusion is that there is a "HappyBrackets" IntelliJ project, and then under Distribution there is also a "HappyBrackets Project" IntelliJ project. The former is the main HappyBrackets source code. The latter is an example / educational project with tutorials and examples that is distributed as part of HappyBrackets.
 
 # Dev Notes
 
-* Gradle task "bundle" builds a single jar file called HB.jar which includes ALL Java including dependent libraries. It then compiles together all of the assets needed to put on the pi: HappyBrackets directory containing libs/HB.jar, config/various_config_files, scripts/various_scripts, data. Zips all of this. This zip is stored at happybrackets.net/downloads/HappyBracketsRuntime.zip, where it can be pulled down onto devices.
-* TBD, we will also deploy HappyBracketsDevKit.zip which will contain everything you need to set up your IntelliJ coding environment. 
-* scripts dir contains shell scripts for pushing elements onto device.
-* The IntelliJ Plugin can be built from the contextual menu on the plugin project file from within IntelliJ. The result is a zip file which users can import into their IntelliJ setup.
+* Gradle task "deploy" (called from within the HappyBrackets IntelliJ project folder) builds a single jar file called HB.jar which includes ALL Java classes including those from dependencies, runs tests, and generates Javadocs. It then compiles together all of the assets needed for the HappyBrackets Developer Kit, including copying HB.jar, javadocs, and the IntelliJ plugin to the required locations.
+* The IntelliJ Plugin can be built from the contextual menu on the plugin project file from within IntelliJ. The result is a zip file which users can import into their IntelliJ setup (you may need to call gradle deploy again once you've done this, to copy the plugin zip file over to the developer kit folder).
+* The scripts directory contains shell scripts for pushing elements onto devices.
+* The Distribution directory contains a script, upload.sh, to upload to happybrackets.net, but no use without the password ;-)
