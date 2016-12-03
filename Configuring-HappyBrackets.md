@@ -1,5 +1,4 @@
 #Configuring HappyBrackets#
-*AKA making your brackets smile*
 
 HappyBrackets does it's best to have sensible defaults for much of it's configuration. Some days these defaults may not be quite right. Fear not for you can change them with configuration files :)
 
