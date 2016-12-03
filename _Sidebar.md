@@ -5,7 +5,14 @@
 * [[Troubleshooting]]
 * [[User FAQ]]
 
+**Further Topics:**
+* [[Using the HB Class]]
+* [[Using the HappyBrackets IntelliJ Plugin]]
+* [[Configuring HappyBrackets]]
+* [[Copying Audio and Classes and Autorunning Actions]]
+
 **Developer Area:** If you are developing or hacking HappyBrackets under the hood.
 * [[Project Structure and Dev Notes]]
 * [[Roadmap]]
 * [[Developer FAQ]]
+* [[Notes on the Pi Setup]]
