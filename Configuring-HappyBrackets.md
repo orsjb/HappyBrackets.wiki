@@ -2,20 +2,15 @@
 
 HappyBrackets does it's best to have sensible defaults for much of it's configuration. Some days these defaults may not be quite right. Fear not for you can change them with configuration files :)
 
-To change the configuration of HappyBrackets simply add your configuration file to the directory ```config``` in the HappyBrackets directory (HappyBrackets/config from the root of the git repo).
-If you look in this directory you should find some files already present:
-```
-controller-config.json.default
-device-config.json.default
-known_devices
-```
+There are two configuration files:
 
-We can ignore ```known_devices```, the two files we are interested in are ```controller-config.json.default``` and ```device-config.json.default```. **Do not change these!**
-Instead create a new file named ```controller-config.json``` or ```device-config.json``` these new files will automatically be used if they exist.
+* `device_config.json` contains settings that are used by the device. It lives on the device in ~/HappyBrackets/config.
+
+* `controller_config.json` contains settings that are used by the HappyBrackets plugin. It lives in a specific plugin location and can be edited from within the plugin.
 
 ## Editing your configuration files ##
 As you may have guessed from the file extension HappyBrackets employs the common JSON format for it's configuration files.
-HappyBrackets may have trouble starting if there are syntax errors in your JSON, so use a JSON editing plugin in your IDE to edit these (Intellij should prompt you to install this the first time you open a .json file). If you are doing this outside of an IDE you can copy and paste the JSON into an online JSON linting tool to make sure there aren't any errors.
+HappyBrackets may have trouble starting if there are syntax errors in your JSON. You can use a JSON editing plugin in your IDE to edit these (Intellij should prompt you to install this the first time you open a .json file). If you are doing this outside of an IDE you can copy and paste the JSON into an online JSON linting tool to make sure there aren't any errors.
 
 ## A note on syntax ##
 In the examples below you may notice that some values are quoted and some are not. JSON infers the types of parameters by their formatting so how you write it is important!
@@ -58,19 +53,20 @@ The common parameters and their defaults are:
   "controlToDevicePort":      2226,
   "controllerDiscoveryPort":  2227,
   "controllerHTTPPort":       2228,
-  "aliveInterval":            1000
+  "aliveInterval":            1000,
+  "useHostname":              true
 }
 ```
 These common parameters are configurable but they must be matching in both your device and controller configuration files.
 
+Note on ```useHostname```: if ```true``` the device will broadcast a nice name to the controller. For compatibility with non-zeroconf enabled systems (This is a common issue if you are running Windows) you can disable this option by setting it to ```false```. If it is false the device will identify itself with an IPv4 address to the controller.
+
 ## Device Configuration ##
 ```json
 {
-    "useHostname": true,
     "polyLimit":   4
 }
 ```
-* ```useHostname``` if ```true``` the device will broadcast a nice name to the controller. For compatibility with non-zeroconf enabled systems (This is a common issue if you are running Windows) you can disable this option by setting it to ```false```. If it is false the device will identify itself with an IPv4 address to the controller.
 
 * ```polyLimit``` controls the maximum number of sounds which may be generated at any given time. This option provides a mechanism for controlling the the performance impact of a composition, ensuring a glitch free playback.
 
@@ -78,11 +74,11 @@ These common parameters are configurable but they must be matching in both your 
 ```json
 {
   "compositionsPath": "compositions",
-  "configDir":        "config",
+  "knowDevicesFile": "known_devices",
   "workingDir":       "."
 }
 ```
 
 * ``` compositionsPath``` The path to your compositions directory
-* ``` configDir``` The path to you config directory
-* ``` workingDir``` the path to your HappyBrackets project directory
+* ``` knowDevicesFile``` The path to you known_devices file
+* ``` workingDir``` The path to your HappyBrackets project directory
