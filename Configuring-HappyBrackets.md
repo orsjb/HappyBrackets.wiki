@@ -62,6 +62,9 @@ These common parameters are configurable but they must be matching in both your 
 Note on ```useHostname```: if ```true``` the device will broadcast a nice name to the controller. For compatibility with non-zeroconf enabled systems (This is a common issue if you are running Windows) you can disable this option by setting it to ```false```. If it is false the device will identify itself with an IPv4 address to the controller.
 
 ## Device Configuration ##
+
+The following are specific to devices only:
+
 ```json
 {
     "polyLimit":   4
@@ -71,6 +74,9 @@ Note on ```useHostname```: if ```true``` the device will broadcast a nice name t
 * ```polyLimit``` controls the maximum number of sounds which may be generated at any given time. This option provides a mechanism for controlling the the performance impact of a composition, ensuring a glitch free playback.
 
 ## Controller Configuration ##
+
+The following are specific to the controller only:
+
 ```json
 {
   "compositionsPath": "compositions",
