@@ -21,7 +21,10 @@
 ## Editing the Known-Devices List ##
 
 The format for known device entries is:
+
 `device_name id`
+
+One entry per line. Device name should be a string with no spaces and id should be an integer.
 
 ## Editing the Configuration ##
 
