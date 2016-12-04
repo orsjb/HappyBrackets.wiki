@@ -1,6 +1,8 @@
-# Notes on common HB class components
+# Notes on common HB class components #
 
-## Fields of HB
+Note: All Javadocs for HappyBrackets are available online [here](http://www.happybrackets.net/doc/).
+
+## Fields of HB ##
 
 * hb.store: a hashtable that can be use to store persistent object.
 * hb.ac: the AudioContext.
