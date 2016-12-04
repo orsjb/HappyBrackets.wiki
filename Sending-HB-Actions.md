@@ -1,0 +1,3 @@
+To run code on the device, you need to implement a subclass of HBAction and implement the `action(HB)` method. There are many examples in the HappyBrackets Project folder. Use the IntelliJ plugin to send classes over. See [[Using the HappyBrackets IntelliJ Plugin]] for more details.
+
+Any class containing the name "hbperm" (whatever capitalisation you like), that lives in the same package as the HBAction you want to send will get sent over as well. This is a trick to make it easier to structure your code into multiple file. However, you should ultimately send those classes over to permanently live on the device.
