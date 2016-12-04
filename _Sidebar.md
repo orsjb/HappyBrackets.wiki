@@ -6,6 +6,7 @@
 
 **Further Topics:**
 * [[Using the HB Class]]
+* [[Sending HB Actions]]
 * [[Using the HappyBrackets IntelliJ Plugin]]
 * [[Configuring HappyBrackets]]
 * [[Copying Audio and Classes and Autorunning Actions]]
