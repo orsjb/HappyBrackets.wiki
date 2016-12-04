@@ -30,6 +30,8 @@ So you want to tell the device which network you want it to connect to. To speak
 
 ### Connecting to the device via ethernet
 
+NOTE: even if you are connecting via Ethernet you will need to have your WiFi dongle plugged in (included on Raspberry Pi 3). This is because the device uses the WiFi MAC address to generate the unique hostname it will use to identify itself.
+
 This assumes you have a standard home WiFi router, or similar, with one or more ethernet sockets on it. Plug your device into your router via ethernet. Make sure your computer is connected to the router over WiFi or ethernet. If you are on a Mac or Windows/Linux machine that has zeroconf (bonjour) set up then your device should appear under Network. The device name will be something like "hb-0ab69495fe15". To remotely log into the device, open a terminal window (Mac/Linux) and type `ssh pi@hb-0ab69495fe15.local`. When prompted for a password, enter raspberry. You should then be logged into the device.
 
 ### Changing the WiFi configuration
