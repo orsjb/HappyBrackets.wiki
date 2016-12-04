@@ -4,18 +4,17 @@ Note: All Javadocs for HappyBrackets are available online [here](http://www.happ
 
 ## Fields of HB ##
 
-* hb.store: a hashtable that can be use to store persistent object.
+* hb.share: a hashtable that can be use to store persistent object.
 * hb.ac: the AudioContext.
 * hb.pl: the PolyLimit object to limit polyphony, used with the hb.sound() method.
 * hb.clock: a master Clock object.
 * hb.masterGainEnv: an Envelope for controlling the master Gain.
 * hb.clockInterval: an Envelope for controlling the master Clock interval.
 * hb.sensors: a class that manages all sensor interaction.
-* hb.share: 
-* hb.rng
-* hb.controller
-* hb.broadcast
-* hb.synch
+* hb.rng: a Java Random class, used for random number generation.
+* hb.controller: used for communication with the Controller.
+* hb.broadcast: used for broadcasting.
+* hb.synch: used for synchronization.
 
 ## Memory storage, persistence and dynamic loading
 
