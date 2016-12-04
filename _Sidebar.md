@@ -1,7 +1,6 @@
 **User Area:** If you are using HappyBrackets to do stuff.
 * [[Getting Started]]
 * [[What's in the Developer Kit Download]]
-* [[Using the HB Class]]
 * [[Troubleshooting]]
 * [[User FAQ]]
 
