@@ -18,6 +18,11 @@
 
 ## Getting Debugging Info ##
 
+## Editing the Known-Devices List ##
+
+The format for known device entries is:
+`device_name id`
+
 ## Editing the Configuration ##
 
 ## Troubleshooting ##
