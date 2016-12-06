@@ -19,6 +19,8 @@ If you do not see it in the sidebar it can be opened from the menus: *View > Too
 
 ## Setup Basics ##
 
+**[TODO what goes here, if anything?]**
+
 ## Global Commands ##
 
 Global commands are commands to manage all devices at once. A global command is sent to all connected devices. The available global commands are:
@@ -94,5 +96,6 @@ Note that once a configuration has been loaded or saved it will be loaded automa
 
 ## Troubleshooting ##
 
+**[TODO remove this, in favour of the Troubleshooting page?]**
 * Can't see device
 * Can't find compiled files
