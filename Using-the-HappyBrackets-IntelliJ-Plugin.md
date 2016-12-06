@@ -13,6 +13,8 @@ The plugin file is included in the HappyBrackets Developer Kit. To install it:
 
 ## Opening the Plugin ##
 
+To open and start the plugin click on the *HappyBrackets* button in the sidebar in IntelliJ.
+
 ## Setup Basics ##
 
 ## Global Commands ##
