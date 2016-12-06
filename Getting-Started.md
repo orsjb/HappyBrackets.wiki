@@ -3,7 +3,7 @@
 0. Make sure the Oracle Java 8 development kit (JDK8) is installed. At a terminal you can type "java -version" to see if it is installed. If you see something like "java version "1.8.0_91"" returned then you're good (don't worry about the last two numbers, or if you have a later version). If not head to the [Oracle JDK8 download page](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) and follow the installation instructions.
 1. Download and install [IntelliJ IDEA](https://www.jetbrains.com/idea/). This is the Java development environment that HappyBrackets integrates with via its plugin.
 2. Download the [HappyBrackets Developer Kit](http://www.happybrackets.net/downloads/HappyBracketsDeveloperKit.zip), unzip it, and put it somewhere permanent (e.g., in your Home folder or Documents folder). This contains the HappyBrackets plugin, an IntelliJ project containing examples, and a mirror of the project folder stored on the client devices.
-3. Install the plugin: From IntelliJ, go to Preferences, then Plugins, then choose "Install plugin from disk", select the file "HappyBrackets_IntelliJ_Plugin.zip" from within the HappyBrackets Developer Kit folder. Restart IntelliJ. 
+3. Install the plugin: From IntelliJ, go to Preferences, then Plugins, then choose "Install plugin from disk", select the file "HappyBrackets_IntelliJ_Plugin.zip" from within the HappyBrackets Developer Kit folder. Restart IntelliJ. More detailed instructions and usage instructions are [here](Using-the-HappyBrackets-IntelliJ-Plugin).
 4. Open the project folder: From IntelliJ, select Open, and select the folder "HappyBrackets Project" which lives within the "HappyBrackets Developer Kit" folder. 
 
 # Setting up your device(s)
