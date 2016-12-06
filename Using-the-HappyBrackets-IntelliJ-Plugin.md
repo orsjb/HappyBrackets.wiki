@@ -54,15 +54,25 @@ All the currently connected devices are listed in the *Devices* panel. Each devi
 
 ## Getting Debugging Info ##
 
+The *Debug* panel may be used to retrieve log messages from connected devices in order to debug problems with the device.
+
+To retrieve the log for a device click the *Start device logging* button and then click on the device in the *Devices* list. If the device's log contains any messages they will be displayed in the text area. As messages are added to a device's log file they will appear in the text area. Note that typically only errors are recorded in a devices log file so it is not unusual for it to be empty.
+
+To start retrieving the log for another device click on that device in the *Devices* list. To stop retrieving logs from devices click *Stop device logging*.
+
 ## Editing the Known-Devices List ##
+
+Devices may be assigned numerical IDs. A device's ID may be used in the code sent to a device to determine which device it is running on.
 
 The format for known device entries is:
 
 `device_name id`
 
-One entry per line. Device name should be a string with no spaces and id should be an integer.
+One entry per line. `device_name` should be the name shown for the device in the *Devices* list and `id` should be a unique integer.
 
 ## Editing the Configuration ##
+
+
 
 ## Troubleshooting ##
 
