@@ -15,6 +15,8 @@ The plugin file is included in the HappyBrackets Developer Kit. To install it:
 
 To open and start the plugin click on the *HappyBrackets* button in the sidebar in IntelliJ.
 
+If you do not see it in the sidebar it can be opened from the menus: *View > Tool Windows > HappyBrackets*.
+
 ## Setup Basics ##
 
 ## Global Commands ##
