@@ -44,6 +44,14 @@ To send the command(s) to a group of devices you must first create a group. Each
 
 ## The Device Strip ##
 
+All the currently connected devices are listed in the *Devices* panel. Each device listing, or strip, contains the following elements:
+* The name of the device, this is usually the host name of the device.
+* **R** a button to reset the HappyBrackets software on the device to its initial state (as when the device was first turned on).
+* **B** a button to tell the device to emit a "bleep" sound, used to test the device.
+* Four checkboxes to specify groupings of devices, see [Sending OSC Commands](#sending-osc-commands).
+* A slider to control the gain or volume of the device.
+* A numerical ID for the device. Devices may be assigned IDs in the Known Devices panel. A device's ID may be used in the code sent to a device to determine which device it is running on.
+
 ## Getting Debugging Info ##
 
 ## Editing the Known-Devices List ##
