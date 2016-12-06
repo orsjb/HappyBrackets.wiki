@@ -34,7 +34,7 @@ Global commands are commands to manage all devices at once. A global command is 
 
 To send code to the devices, select the class containing the code from the drop-down box under *Send Composition*. Then click the *All* button to send the code to all devices. For more information on creating classes suitable for sending see [Sending HB Actions](Sending-HB-Actions).
 
-If you cannot find the class you want to send click the *Refresh* button under *Composition folder*. If you can still not see it, make sure the correct composition folder is selected; you can change it by clicking the *Change* button.
+If you cannot find the class you want to send click the *Refresh* button under *Composition folder*. If you can still not see it, make sure the correct composition folder is selected; you can change it by clicking the *Change* button. The composition folder should generally be the *build* folder for your IntelliJ project, containing the *.class* files.
 
 ## Sending OSC Commands ##
 
