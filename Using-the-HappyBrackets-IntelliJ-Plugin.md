@@ -21,9 +21,12 @@ If you do not see it in the sidebar it can be opened from the menus: *View > Too
 
 ## Global Commands ##
 
-* Reset
-* Reset Sounding
-* Clear Sound
+Global commands are commands to manage all devices at once. A global command is sent to all connected devices. The available global commands are:
+* **Reboot** Tells all devices to restart. This has the same effect as turning the devices off and on.
+* **Shutdown** Tells all devices to completely turn off.
+* **Reset** Tells the HappyBrackets software on all devices to reset itself to the initial state (as when the device was first turned on).
+* **Reset Sounding** This is the same as *Reset* except that any sound that is currently playing will finish playing.
+* **Clear Sound** This immediately stops all sounds currently playing on all devices.
 
 ## Sending Code ##
 
