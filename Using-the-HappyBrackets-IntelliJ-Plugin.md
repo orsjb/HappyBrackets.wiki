@@ -3,12 +3,12 @@
 First make sure that you have IntelliJ IDEA installed and have downloaded the HappyBrackets Developer Kit, see [Getting Started](Getting-Started) if not.
 
 The plugin file is included in the HappyBrackets Developer Kit. To install it:
-1 Open IntelliJ.
-2 Open the *File* menu and select *Settings* (on Windows and Linux) or *Preferences* (on Mac).
-3 Click on *Plugins*.
-4 Click the *Install plugin from disk...* button.
-5 Navigate to where you downloaded the HappyBrackets Developer Kit and select the file *HappyBrackets_IntelliJ_Plugin.zip*.
-6 Close and restart IntelliJ.
+    1 Open IntelliJ.
+    2 Open the *File* menu and select *Settings* (on Windows and Linux) or *Preferences* (on Mac).
+    3 Click on *Plugins*.
+    4 Click the *Install plugin from disk...* button.
+    5 Navigate to where you downloaded the HappyBrackets Developer Kit and select the file *HappyBrackets_IntelliJ_Plugin.zip*.
+    6 Close and restart IntelliJ.
 
 ## Opening the Plugin ##
 
