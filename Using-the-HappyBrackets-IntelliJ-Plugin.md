@@ -50,7 +50,7 @@ All the currently connected devices are listed in the *Devices* panel. Each devi
 * **B** a button to tell the device to emit a "bleep" sound, used to test the device.
 * Four checkboxes to specify groupings of devices, see [Sending OSC Commands](#sending-osc-commands).
 * A slider to control the gain or volume of the device.
-* A numerical ID for the device. Devices may be assigned IDs in the Known Devices panel. A device's ID may be used in the code sent to a device to determine which device it is running on.
+* A numerical ID for the device. Devices may be assigned IDs in the Known Devices panel, see [Editing the Known-Devices List](#editing-the-known-devices-list). A device's ID may be used in the code sent to a device to determine which device it is running on.
 
 ## Getting Debugging Info ##
 
