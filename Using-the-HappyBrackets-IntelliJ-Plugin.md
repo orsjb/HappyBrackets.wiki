@@ -70,6 +70,10 @@ The format for known device entries is:
 
 One entry per line. `device_name` should be the name shown for the device in the *Devices* list and `id` should be a unique integer.
 
+Once you have finished editing the list of known devices click the *Apply* button to assign the new IDs to the connected devices.
+
+If you want to keep a set of known devices to use later in a future session then you can save it to a file by clicking the *Save* button. To load a previously saved set of known devices click the *Load* button. To reset the set of known devices to the previously saved or loaded set click the *Reset* button.
+
 ## Editing the Configuration ##
 
 
