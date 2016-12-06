@@ -72,7 +72,13 @@ One entry per line. `device_name` should be the name shown for the device in the
 
 Once you have finished editing the list of known devices click the *Apply* button to assign the new IDs to the connected devices.
 
-If you want to keep a set of known devices to use later in a future session then you can save it to a file by clicking the *Save* button. To load a previously saved set of known devices click the *Load* button. To reset the set of known devices to the previously saved or loaded set click the *Reset* button. Note that once a set of known devices has been loaded or saved that set will be loaded automatically the next time the plugin is started.
+If you want to keep a set of known devices to use later in a future session then you can save it to a file by clicking the *Save* button. 
+
+To load a previously saved set of known devices click the *Load* button. 
+
+To reset the set of known devices to the previously saved or loaded set click the *Reset* button. 
+
+Note that once a set of known devices has been loaded or saved that set will be loaded automatically the next time the plugin is started.
 
 ## Editing the Configuration ##
 
@@ -80,7 +86,11 @@ The configuration settings may be changed in the *Configuration* panel. For info
 
 Once you have finished editing the configuration click the *Apply* button to apply it. 
 
-If you want to keep a configuration to use later in a future session then you can save it to a file by clicking the *Save* button. To load a previously saved configuration click the *Load* button. To reset the configuration to the previously saved or loaded configuration click the *Reset* button. Note that once a configuration has been loaded or saved it will be loaded automatically the next time the plugin is started.
+If you want to keep a configuration to use later in a future session then you can save it to a file by clicking the *Save* button. To load a previously saved configuration click the *Load* button.
+
+To reset the configuration to the previously saved or loaded configuration click the *Reset* button. 
+
+Note that once a configuration has been loaded or saved it will be loaded automatically the next time the plugin is started.
 
 ## Troubleshooting ##
 
