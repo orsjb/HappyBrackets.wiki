@@ -36,11 +36,11 @@ If you cannot find the class you want to send click the *Refresh* button under *
 
 ## Sending OSC Commands ##
 
-Custom OSC commands can be sent to a group of or all connected devices. To send commands first enter one or more commands in the text box under *Send Custom Command*, separate commands with a semicolon (;).
+Custom OSC commands can be sent to a group of or all connected devices. To send commands first enter one or more commands in the text box under *Send Custom Command*, separating multiple commands with semicolons (;).
 
 To send the command(s) to all devices click the *All* button.
 
-To send the command(s) to a group of devices you must first create a group. Each device listed in the *Devices* panel has four checkboxes. These correspond to (up to) four groups. To add a device to a group click the checkbox for that group on the device. Once you have defined the desired group(s), click the corresponding group button under *Send Custom Command*: **1**, **2**, **3** or **4**.
+To send the command(s) to a group of devices you must first create a group. Each device listed in the *Devices* panel has four checkboxes. These correspond to (up to) four groups. To add a device to a group click the checkbox for that group on the device. Once you have defined the desired group(s), click the corresponding group button under *Send Custom Command*: *1*, *2*, *3* or *4*.
 
 ## The Device Strip ##
 
