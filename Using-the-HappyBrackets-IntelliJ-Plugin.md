@@ -23,7 +23,7 @@ If you do not see it in the sidebar it can be opened from the menus: *View > Too
 
 ## The Device Strip ##
 
-All the currently connected devices are listed in the *Devices* panel. Each device listing, or strip, contains the following elements:
+All currently connected devices are listed in the *Devices* panel. Each device listing, or strip, contains the following elements:
 * The name of the device, this is usually the host name of the device, in the top left.
 * The current status of the device if an error has occurred, or the ID for the device, in the top right.
 * **R** Reset, a button to reset the HappyBrackets software on the device to its initial state (as when the device was first turned on).
