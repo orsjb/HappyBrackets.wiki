@@ -1,3 +1,5 @@
+Note: the plugin has gone through a number of revisions since the instructional videos were produced, see [Changes to IntelliJ Plugin since videos were produced](Changes-to-IntelliJ-Plugin-since-videos-were-produced) for an overview of these changes.
+
 ## Installing the Plugin ##
 
 First make sure that you have IntelliJ IDEA installed and have downloaded the HappyBrackets Developer Kit, see [Getting Started](Getting-Started) if not.
