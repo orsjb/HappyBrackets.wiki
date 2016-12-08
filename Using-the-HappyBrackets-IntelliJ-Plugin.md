@@ -21,6 +21,26 @@ If you do not see it in the sidebar it can be opened from the menus: *View > Too
 
 **[TODO what goes here, if anything?]**
 
+## The Device Strip ##
+
+All the currently connected devices are listed in the *Devices* panel. Each device listing, or strip, contains the following elements:
+* The name of the device, this is usually the host name of the device, in the top left.
+* The current status of the device if an error has occurred, or the ID for the device, in the top right.
+* **R** Reset, a button to reset the HappyBrackets software on the device to its initial state (as when the device was first turned on).
+* **RS** Reset Sounding, this is the same as *Reset* except that any sound that is currently playing will finish playing.
+* **CS** Clear Sound, a button to immediately stop all sound currently playing on the device.
+* **B** Bleep, a button to tell the device to emit a "bleep" sound, used to test the device.
+* Four checkboxes to specify groupings of devices, see [Sending OSC Commands](#sending-osc-commands).
+* A slider to control the gain or volume of the device.
+
+To select a device - for example to send code or a command to that device - click anywhere in the device strip that's not a button, checkbox, etc. 
+
+Devices may be assigned IDs in the Known Devices panel, see [Editing the Known-Devices List](#editing-the-known-devices-list). A device's ID may be used in the code sent to a device to determine which device it is running on.
+
+### Device Groups ###
+
+Devices can be grouped together, this allows sending code and commands to a specific set of devices. Up to four groups may be created. Each device listed in the *Devices* panel has four checkboxes, corresponding to the four possible groups, *1*, *2*, *3* and *4*. To add a device to a group click the checkbox for that group on the device.
+
 ## Global Commands ##
 
 Global commands are commands to manage all devices at once. A global command is sent to all connected devices. The available global commands are:
@@ -32,27 +52,15 @@ Global commands are commands to manage all devices at once. A global command is 
 
 ## Sending Code ##
 
-To send code to the devices, select the class containing the code from the drop-down box under *Send Composition*. Then click the *All* button to send the code to all devices. For more information on creating classes suitable for sending see [Sending HB Actions](Sending-HB-Actions).
+To send code to the devices, select the class containing the code from the drop-down box under *Send Composition*. Then click the *All* button to send the code to all devices, the *Selected* button to send to the currently selected device, or *1*, *2*, *3* or *4* to send to devices in the corresponding group. 
+
+For more information on creating classes suitable for sending see [Sending HB Actions](Sending-HB-Actions).
 
 If you cannot find the class you want to send click the *Refresh* button under *Composition folder*. If you can still not see it, make sure the correct composition folder is selected; you can change it by clicking the *Change* button. The composition folder should generally be the *build* folder for your IntelliJ project, containing the *.class* files.
 
 ## Sending OSC Commands ##
 
-Custom OSC commands can be sent to a group of or all connected devices. To send commands first enter one or more commands in the text box under *Send Custom Command*, separating multiple commands with semicolons (;).
-
-To send the command(s) to all devices click the *All* button.
-
-To send the command(s) to a group of devices you must first create a group. Each device listed in the *Devices* panel has four checkboxes. These correspond to (up to) four groups. To add a device to a group click the checkbox for that group on the device. Once you have defined the desired group(s), click the corresponding group button, *1*, *2*, *3* or *4*, under *Send Custom Command*.
-
-## The Device Strip ##
-
-All the currently connected devices are listed in the *Devices* panel. Each device listing, or strip, contains the following elements:
-* The name of the device, this is usually the host name of the device.
-* **R** a button to reset the HappyBrackets software on the device to its initial state (as when the device was first turned on).
-* **B** a button to tell the device to emit a "bleep" sound, used to test the device.
-* Four checkboxes to specify groupings of devices, see [Sending OSC Commands](#sending-osc-commands).
-* A slider to control the gain or volume of the device.
-* A numerical ID for the device. Devices may be assigned IDs in the Known Devices panel, see [Editing the Known-Devices List](#editing-the-known-devices-list). A device's ID may be used in the code sent to a device to determine which device it is running on.
+Custom OSC commands can be sent to connected devices. To send commands first enter one or more commands in the text box under *Send Custom Command*, separating multiple commands with semicolons (;). Then click the *All* button to send to all devices, the *Selected* button to send to the currently selected device, or *1*, *2*, *3* or *4* to send to devices in the corresponding group.
 
 ## Getting Debugging Info ##
 
