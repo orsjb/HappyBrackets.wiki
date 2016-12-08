@@ -37,7 +37,7 @@ To select a device - for example to send code or a command to that device - clic
 
 Devices may be assigned IDs in the Known Devices panel, see [Editing the Known-Devices List](#editing-the-known-devices-list). A device's ID may be used in the code sent to a device to determine which device it is running on.
 
-### Device Groups ###
+## Device Groups ##
 
 Devices can be grouped together, this allows sending code and commands to a specific set of devices. Up to four groups may be created. Each device listed in the *Devices* panel has four checkboxes, corresponding to the four possible groups, *1*, *2*, *3* and *4*. To add a device to a group click the checkbox for that group on the device.
 
