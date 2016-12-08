@@ -30,7 +30,7 @@ All currently connected devices are listed in the *Devices* panel. Each device l
 * **RS** Reset Sounding, this is the same as *Reset* except that any sound that is currently playing will finish playing.
 * **CS** Clear Sound, a button to immediately stop all sound currently playing on the device.
 * **B** Bleep, a button to tell the device to emit a "bleep" sound, used to test the device.
-* Four checkboxes to specify groupings of devices, see [Sending OSC Commands](#sending-osc-commands).
+* Four checkboxes to specify groupings of devices, see [Device Groups](#device-groups).
 * A slider to control the gain or volume of the device.
 
 To select a device - for example to send code or a command to that device - click anywhere in the device strip that's not a button, checkbox, etc. 
