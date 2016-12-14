@@ -19,10 +19,6 @@ To open and start the plugin click on the *HappyBrackets* button in the sidebar 
 
 If you do not see it in the sidebar it can be opened from the menus: *View > Tool Windows > HappyBrackets*.
 
-## Setup Basics ##
-
-**[TODO what goes here, if anything?]**
-
 ## The Device Strip ##
 
 All currently connected devices are listed in the *Devices* panel. Each device listing, or strip, contains the following elements:
@@ -103,9 +99,3 @@ If you want to keep a configuration to use later in a future session then you ca
 To reset the configuration to the previously saved or loaded configuration click the *Reset* button. 
 
 Note that once a configuration has been loaded or saved it will be loaded automatically the next time the plugin is started.
-
-## Troubleshooting ##
-
-**[TODO remove this, in favour of the Troubleshooting page?]**
-* Can't see device
-* Can't find compiled files
