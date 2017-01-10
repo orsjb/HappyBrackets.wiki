@@ -6,7 +6,7 @@
 3. Install the plugin: From IntelliJ, go to Preferences, then Plugins, then choose "Install plugin from disk", select the file "HappyBrackets_IntelliJ_Plugin.zip" from within the HappyBrackets Developer Kit folder. Restart IntelliJ. More detailed installation and usage instructions are [here](Using-the-HappyBrackets-IntelliJ-Plugin).
 4. Open the project folder: From IntelliJ, select Open, and select the folder "HappyBrackets Project" which lives within the "HappyBrackets Developer Kit" folder. 
 
-If you find that you have any red text indicating errors in your project, or if you are unable to run the programs, then the most likely reason for this is that IntelliJ is not configured with the correct Java Development Kit (even through you have installed it). This is a common problem on Windows. If this happens then go to the "File" menu and choose "Project Structure...". Under the "Project" tab there is a chooser to choose the Project SDK. You may need to select "New" and then "JDK". This will allow you to choose a folder where your Java 8 JDK lives.
+If you find that you have any red text indicating errors in your project, or if you are unable to run the programs, then the most likely reason for this is that IntelliJ is not configured with the correct Java Development Kit (even though you have installed it). This is a common problem on Windows. If this happens then go to the "File" menu and choose "Project Structure...". Under the "Project" tab there is a chooser to choose the Project SDK. You may need to select "New" and then "JDK". This will allow you to choose a folder where your Java 8 JDK lives.
 
 # Setting up your device(s)
 
