@@ -1,7 +1,6 @@
 If you are completing the Kadenze course you will need to purchase the hardware below to be able to run your 
 
-* A computer capable of running Java 8 and IntelliJ 2016. (See IntelliJ system requirements here https://www.jetbrains.com/idea/download/). 
-
+* **A computer** capable of running Java 8 and IntelliJ 2016. (See IntelliJ system requirements here https://www.jetbrains.com/idea/download/). 
 Most recent computers will be capable. 
 
 * **A Raspberry Pi version 2 or 3.** (Required from Session 4 onwards).
