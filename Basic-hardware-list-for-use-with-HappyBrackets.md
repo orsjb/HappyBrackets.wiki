@@ -1,4 +1,4 @@
-If you are completing the Kadenze course you will need to purchase the hardware below to be able to run your 
+If you are completing the Kadenze course you will need to purchase the hardware below to be able to run your code on a Raspberry Pi. 
 
 * **A computer** capable of running Java 8 and IntelliJ 2016. (See IntelliJ system requirements here https://www.jetbrains.com/idea/download/). 
 Most recent computers will be capable. 
@@ -7,7 +7,7 @@ Most recent computers will be capable.
 The version 3 is the version you will receive currently (Jan 2016) and has wifi builtin. If you are using an older version 2 device you will also need to provide a wifi dongle. You can also use either version with ethernet cables instead of wifi.  
 
 *  **A micro SD with at least 8GB.**
-Your Raspberry Pi needs a micro-SD to contain its operating system. 
+Your Raspberry Pi needs a micro-SD to contain its operating system. Most Raspberry Pis sold these days will come with an SD card containing 'NOOBS', but if you haven't got one you'll need to obtain one. 
 
 * **A WiFi router** (normal domestic home WiFi router is fine).
 You'll probably need a wifi router that you can control.
