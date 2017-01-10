@@ -1,6 +1,7 @@
 **User Area:** If you are using HappyBrackets to do stuff.
 * [[Getting Started]]
 * [[What's in the Developer Kit Download]]
+* [[Basic hardware list for use with HappyBrackets]]
 * [[Troubleshooting]]
 * [[User FAQ]]
 
