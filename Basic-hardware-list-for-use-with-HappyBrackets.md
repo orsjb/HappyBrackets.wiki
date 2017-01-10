@@ -4,7 +4,7 @@ If you are completing the Kadenze course you will need to purchase the hardware 
 
 Most recent computers will be capable. 
 
-* A Raspberry Pi version 2 or 3. (Required from Session 4 onwards).
+* _A Raspberry Pi version 2 or 3_. (Required from Session 4 onwards).
 The version 3 is the version you will receive currently (Jan 2016) and has wifi builtin. If you are using an older version 2 device you will also need to provide a wifi dongle. You can also use either version with ethernet cables instead of wifi.  
 
 * A micro SD with at least 8GB. 
