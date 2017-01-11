@@ -1,4 +1,6 @@
-If you are completing the Kadenze course you will need to purchase the hardware below to be able to run your code on a Raspberry Pi. 
+The list below covers the basic equipment you'll need if you are planning to use HappyBrackets to run code on a Raspberry Pi.
+
+If you are completing the Kadenze course you will need to purchase the hardware below to be able to complete sessions 4 through 10.  
 
 ### Required for Session 1-10
 * **A computer** capable of running Java 8 and IntelliJ 2016. (See IntelliJ system requirements here https://www.jetbrains.com/idea/download/). 
