@@ -22,7 +22,7 @@ From an existing Linux installation (Debian flavour, works on the Raspberry Pi w
 
 `wget --no-check-certificate -N https://raw.githubusercontent.com/orsjb/HappyBrackets/master/DeviceSetup/setup-image.sh`
 
-`bash setup-image.sh`
+`sudo bash setup-image.sh`
 
 # Getting your device(s) on the network
 
