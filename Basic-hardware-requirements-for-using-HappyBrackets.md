@@ -22,3 +22,5 @@ You'll probably need a wifi router that you can control.
 
 * **A Raspberry Pi SenseHat sensor**
 This is required for sensor input to the raspberry pi. Other sensors can be used, but at this stage there is limited support. The Sensehat sensor provides acceleration, rotation, compass, humidity, temperature, and pressure. 
+
+Note: You can extend to two or more Raspberry Pis easily. 
