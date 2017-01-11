@@ -62,3 +62,9 @@ You can then edit the entires for wpa-ssid and wpa-psk accordingly. To save your
 ## Option 2
 
 The device diskimage is set up to default to the WiFi network "PINet" with password "happybrackets". You could just create this network configuration using your phone or a regular WiFi router (either your home one or a spare). Then connect to it with your computer. The devices should all connect to this network.
+
+# Security Note
+
+Once set up on a Raspberry Pi, HappyBrackets runs a program that listens for incoming code commands. This exposes your Raspberry Pi to being hacked from anyone on the same local network, if they wished to do so, using the HappyBrackets library (you are sending code to the device, so they can too). You should ensure that you operate on a closed network for which only you have access. There is also an option in the HappyBrackets run.sh script that allows you to set the device *not* to listen for commands (useful if you have set a HappyBrackets action to autorun and don't need to live code the device), or to listen only to commands coming from localhost (useful when you are running the HappyBrackets client on your host computer). 
+
+In fact, Raspberry Pis also come with default username (pi) and password (raspberry), so unless these login details are changed they are quite vulnerable to hacking in general, with or without HappyBrackets.
