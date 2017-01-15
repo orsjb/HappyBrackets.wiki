@@ -16,6 +16,8 @@ Download our readymade disk image [here](https://www.dropbox.com/s/xwnu7lg4y60ix
 
 Flash this onto a blank SD card using the instructions provided by Raspberry Pi [here](https://www.raspberrypi.org/documentation/installation/installing-images/). 
 
+Your SD card must have at least 16GB capacity.
+
 ## Option 2
 
 From an existing Linux installation (Debian flavour, works on the Raspberry Pi with Raspbian and [NOOBS](https://www.raspberrypi.org/documentation/installation/noobs.md), which is a bit easier to flash to a disk), ensure you have an internet connection, then run the following two commands at the commandline:
@@ -23,6 +25,8 @@ From an existing Linux installation (Debian flavour, works on the Raspberry Pi w
 `wget --no-check-certificate -N https://raw.githubusercontent.com/orsjb/HappyBrackets/master/DeviceSetup/setup-image.sh`
 
 `sudo bash setup-image.sh`
+
+Note you will be prompted to type 'Y' to approve/continue at various points, so keep an eye on the output.
 
 # Getting your device(s) on the network
 
