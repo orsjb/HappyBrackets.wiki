@@ -22,11 +22,11 @@ If you cannot determine why something is not working you may need to get the deb
 
 There are two ways of getting debug output from a device: using the Debug panel in the IntelliJ Plugin (easiest), and logging into the device from the command line (harder but more reliable in some circumstances). 
 
-## Using the Debug panel in the IntelliJ Plugin
+#### Using the Debug panel in the IntelliJ Plugin
 
 Usage of the Debug panel is described on the page [Using the HappyBrackets IntelliJ Plugin](Using-the-HappyBrackets-IntelliJ-Plugin#getting-debugging-info)
 
-## Logging into the device from the command line
+#### Logging into the device from the command line
 
 This assumes you know your device's name or IP address. See above. 
 
