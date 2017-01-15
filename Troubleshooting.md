@@ -8,6 +8,10 @@ If you are on a Mac or Windows/Linux machine which has zeroconf, then the first 
 
 The device should make 3 bleeps when it has booted up. This can take a minute or longer, so give it plenty of time. If there is no sound, check your speakers or headphones work (plug them into something else). If still no sound, follow the instructions below for logging into and checking the error output on the device.
 
+### I can send commands to the device but not code
+
+If you can send commands to the device, for example the "bleep" command by clicking on the `B` button for the device, but any code you send doesn't seem to run, you might need to check that the `encryptionKey` parameter in the configuration files for the controller and the device match. If this doesn't help, see [[logging-in-and-checking-the-error-output]].
+
 ### I can't run a specific piece of code.
 
 By this you mean: I can run one of the example pieces of code, and I can hear sound (if not see above), but I can't run *this specific* bit of code. It's time to get debugging. 
