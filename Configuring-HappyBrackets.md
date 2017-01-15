@@ -54,7 +54,8 @@ The common parameters and their defaults are:
   "controllerDiscoveryPort":  2227,
   "controllerHTTPPort":       2228,
   "aliveInterval":            1000,
-  "useHostname":              true
+  "useHostname":              true,
+  "encryptionKey":            "abc123"
 }
 ```
 These common parameters are configurable but they must be matching in both your device and controller configuration files.
@@ -69,8 +70,11 @@ These common parameters are configurable but they must be matching in both your 
 * ```controllerHTTPPort```: port on which HTTP operates.
 * ```aliveInterval```: interval between heartbeat messages from device.
 * ```useHostname```: attempt to resolve hostnames rather than use IP addresses (better on Mac/Linux, worse on Windows).
+* ```encryptionKey```: the key (password) used to encrypt class files sent from the controller to the device(s).
 
 Note on ```useHostname```: if ```true``` the device will broadcast a nice name to the controller. For compatibility with non-zeroconf enabled systems (This is a common issue if you are running Windows) you can disable this option by setting it to ```false```. If it is false the device will identify itself with an IPv4 address to the controller.
+
+Note on ```encryptionKey```: Setting the encryption key to a non-default value helps prevent controllers created by third-parties from sending potentially malicious class files to the devices on your network. Use a hard to guess string value (same as a password).
 
 ## Device Configuration ##
 
