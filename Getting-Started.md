@@ -24,7 +24,7 @@ From an existing Linux installation (Debian flavour, works on the Raspberry Pi w
 
 `wget --no-check-certificate -N https://raw.githubusercontent.com/orsjb/HappyBrackets/master/DeviceSetup/setup-image.sh`
 
-`sudo bash setup-image.sh`
+`bash setup-image.sh`
 
 Note you will be prompted to type 'Y' to approve/continue at various points, so keep an eye on the output.
 
