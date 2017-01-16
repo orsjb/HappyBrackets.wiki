@@ -1,0 +1,11 @@
+Once your device is set up to use HappyBrackets it should connect to the default WiFi network and using zeroconf (Bonjour) should be visible on the network. Your device's network hostname will be of the form hb-abcd12345678 where the latter part of the name is derived from your device's MAC address. This hostname should appear in your system's network browser and should also appear as the device's name in the IntelliJ HappyBrackets plugin. Note that the hostname is sometime appended with ".local". This is a feature of the network autodiscover process. 
+
+Once you have found the device's name you can use the ssh command to connect to it:
+
+`ssh pi@hb-abcd12345678.local`
+
+You will be prompted to enter your password. The default password is "raspberry".
+
+You should immediately change your password. Log into the device and call `sudo raspi-config` and select the option to change your password. 
+
+You can also change the WiFi network settings by editing the file /etc/network/interfaces.
