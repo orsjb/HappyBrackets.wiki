@@ -6,6 +6,7 @@
 * [[User FAQ]]
 
 **Further Topics:**
+* [[Logging into the device via SSH]]
 * [[Using the HB Class]]
 * [[Sending HB Actions]]
 * [[Using the HappyBrackets IntelliJ Plugin]]
