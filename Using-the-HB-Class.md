@@ -32,17 +32,5 @@ clearSound: removes all sounding objects (inputs of `hb.ac`, and `hb.pl`), but n
 `hb.controller` is used to send/receive OSC messages to/from the Controller.
 `hb.broadcast` is used to send/receive OSC messages to/from all other agents.
 
-## Synch
-
-
-## Sensors
-
-
-## Audio
-
-
-## Patterns
-
-
 
 
