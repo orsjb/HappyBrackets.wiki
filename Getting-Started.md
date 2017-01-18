@@ -14,7 +14,7 @@ NOTE: You are strongly advised to change your password once you have set up your
 
 ## Option 1
 
-Download our readymade disk image [here](https://www.dropbox.com/s/xwnu7lg4y60ix8q/HappyBrackets.iso?dl=0) (16GB image). 
+Download our readymade disk image at http://www.happybrackets.net/downloads/. 
 
 Flash this onto a blank SD card using the instructions provided by Raspberry Pi [here](https://www.raspberrypi.org/documentation/installation/installing-images/). 
 
