@@ -16,31 +16,39 @@ NOTE: You are strongly advised to change your password once you have set up your
 
 Download our readymade disk image at http://www.happybrackets.net/downloads/. 
 
-Flash this onto a blank SD card using the instructions provided by Raspberry Pi [here](https://www.raspberrypi.org/documentation/installation/installing-images/). 
+Flash this onto a blank SD card using the instructions provided by Raspberry Pi [here] (https://www.raspberrypi.org/documentation/installation/installing-images/). Make sure you replace the name of the image they suggest ('path_of_your_image.img') to flash with the image you've downloaded from us after it has been unzipped. 
+
+WARNING! Follow the instructions very carefully as you can cause damage to your computer as listed in the instructions. 
 
 Your SD card must have at least 16GB capacity.
 
+
 ## Option 2
 
-From an existing Linux installation (eg. Raspbian and [NOOBS](https://www.raspberrypi.org/documentation/installation/noobs.md), which is a bit easier to flash to a disk), ensure you have an internet connection, then run the following two commands at the commandline:
+From an existing fresh Linux installation (eg. Raspbian and [NOOBS](https://www.raspberrypi.org/documentation/installation/noobs.md), which is a bit easier to flash to a disk), ensure you have an internet connection, then run the following two commands at the commandline:
 
 `wget --no-check-certificate -N https://raw.githubusercontent.com/orsjb/HappyBrackets/master/DeviceSetup/setup-image.sh`
 
 `bash setup-image.sh`
 
-Note you will be prompted to type 'Y' to approve/continue at various points, so keep an eye on the output.
+NOTE: Do not use your only Raspberry Pi SD card as the changes made by the script may interact poorly with whatever custom setup you have for your system. However, it is designed to interact with a fresh NOOBS system relatively accurately. The script will eventually RENAME your Pi's hostname on its first restart. It may also affect your network settings.  
+
+To setup a pi to automatically connect to a network 'PInet' with password 'happybrackets' get the 'interfaces' file and copy it to /etc/network` using the following commands:
+
+`wget --no-check-certificate -N https://raw.githubusercontent.com/orsjb/HappyBrackets/master/DeviceSetup/interfaces`
+
+`sudo mv interfaces /etc/network/interfaces`
 
 # Getting your device(s) on the network
-
 ## Option 1
 
-So you want to tell the device which network you want it to connect to. To speak to the device you will either have to connect it to a screen and keyboard, or connect the device to your network using an ethernet cable and then use the commandline to log into the device. 
+So you want to tell the device which network you want it to connect to. To connect to the device you will either have to connect it to a screen and keyboard, or connect the device to your network using an ethernet cable and then use the commandline to log into the device. 
 
 ### Connecting to the device via ethernet
 
 NOTE: even if you are connecting via Ethernet you will need to have your WiFi dongle plugged in (included on Raspberry Pi 3). This is because the device uses the WiFi MAC address to generate the unique hostname it will use to identify itself.
 
-This assumes you have a standard home WiFi router, or similar, with one or more ethernet sockets on it. Plug your device into your router via ethernet. Make sure your computer is connected to the router over WiFi or ethernet. If you are on a Mac or Windows/Linux machine that has zeroconf (bonjour) set up then your device should appear under Network. The device name will be something like "hb-0ab69495fe15". To remotely log into the device, open a terminal window (Mac/Linux) and type `ssh pi@hb-0ab69495fe15.local`. When prompted for a password, enter raspberry. You should then be logged into the device.
+This assumes you have a standard home WiFi router, or similar, with two or more ethernet sockets on it. Plug your device into your router via ethernet. Make sure your computer is connected to the router over WiFi or ethernet. If you are on a Mac or Windows/Linux machine that has zeroconf (bonjour) set up then your device should appear under Network. The device name will be something like "hb-0ab69495fe15". To remotely log into the device, open a terminal window (Mac/Linux) and type `ssh pi@hb-0ab69495fe15.local`. When prompted for a password, enter raspberry. You should then be logged into the device.
 
 ### Changing the WiFi configuration
 
@@ -63,11 +71,11 @@ This will give you an editor that allows you to edit your network interfaces con
          wpa-psk "happybrackets"
 
 
-You can then edit the entires for wpa-ssid and wpa-psk accordingly. To save your changes, enter `control-x`, then press 'y' to confirm, and hit return. Restart the device without any wired network connection.
+You can then edit the entries for wpa-ssid and wpa-psk accordingly. To save your changes, enter `control-x`, then press 'y' to confirm, and hit return. Restart the device without any wired network connection.
 
 ## Option 2
 
-The device diskimage is set up to default to the WiFi network "PINet" with password "happybrackets". You could just create this network configuration using your phone or a regular WiFi router (either your home one or a spare). Then connect to it with your computer. The devices should all connect to this network.
+The device diskimage is set up to default to the WiFi network "PINet" with password "happybrackets". You could just create this network configuration using your phone or a regular WiFi router (either your home one or a spare). Then connect to it with your computer. The devices should all connect to this network automatically.
 
 # Security Notes
 
