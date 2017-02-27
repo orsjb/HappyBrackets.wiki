@@ -8,19 +8,19 @@
 
 If you find that you have any red text indicating errors in your project, or if you are unable to run the programs, then the most likely reason for this is that IntelliJ is not configured with the correct Java Development Kit (even though you have installed it). This is a common problem on Windows. If this happens then go to the "File" menu and choose "Project Structure...". Under the "Project" tab there is a chooser to choose the Project SDK. You may need to select "New" and then "JDK". This will allow you to choose a folder where your Java 8 JDK lives.
 
-# Setting up your device(s)
-
-NOTE: You are strongly advised to change your password once you have set up your device. Once you've followed the instructions to ssh into your device, type `sudo raspi-config` and select the option to change your password.
+# Setting up your Raspberry Pi(s)
+There are two parts to setting up your Raspberry Pi. First is to install the software on the SD card, and the next is to make sure that your Raspberry Pi can connect to the network.
 
 ## Option 1
 
-Download our readymade disk image at http://www.happybrackets.net/downloads/. 
+Download our readymade disk image from http://www.happybrackets.net/downloads/. 
 
-Flash this onto a blank SD card using the instructions provided by Raspberry Pi [here] (https://www.raspberrypi.org/documentation/installation/installing-images/). Make sure you replace the name of the image they suggest ('path_of_your_image.img') to flash with the image you've downloaded from us after it has been unzipped. 
+Flash this image onto a blank SD card using the instructions provided by Raspberry Pi [here] (https://www.raspberrypi.org/documentation/installation/installing-images/). Make sure you replace the name of the image they suggest (eg 'path_of_your_image.img') to flash with the image you've downloaded from us after it has been unzipped. 
 
 WARNING! Follow the instructions very carefully as you can cause damage to your computer as listed in the instructions. 
 
-Your SD card must have at least 16GB capacity.
+Your SD card must have at least 16GB capacity. 
+Your network settings will be automatically set to SSID: 'PINet' and password 'happybrackets'. See Option 2 of Connecting to the Network, below. 
 
 
 ## Option 2
@@ -75,10 +75,14 @@ You can then edit the entries for wpa-ssid and wpa-psk accordingly. To save your
 
 ## Option 2
 
-The device diskimage is set up to default to the WiFi network "PINet" with password "happybrackets". You could just create this network configuration using your phone or a regular WiFi router (either your home one or a spare). Then connect to it with your computer. The devices should all connect to this network automatically.
+The device disk-image that is distributed is set up to default to the WiFi network "PINet" with password "happybrackets". To change this configuration might require you to use the device with a screen and keyboard OR connect using ethernet. 
+
+Alternatively, you could just create this network configuration on your phone or on a regular WiFi router by changing the WiFi network settings. The devices should all connect to this network automatically if the SSID is "PINet" with password "happybrackets". 
+
+NOTE ABOUT PHONES: If you are using an Android phone most of them will allow you to setup the SSID and password for a 'personal hotspot' (some will give more options than others). If you are using an **iOS phone** with a personal hotspot, you can change the password, but will **not** be allowed to edit the SSID, unless you change the whole name of the phone using iTunes. Once you do this, however, you should be able to use your iOS phone to act as a WiFi router to connect to your Pi. 
 
 # Security Notes
 
-1) The disk image we share comes with the default RaspberryPi login details (user=pi, password=raspberry) and with ssh login enabled. This means that someone could log into your device and control it. You are strongly encouraged to change the Raspberry Pi user password from its default. To do this, when logged into your Pi type `sudo raspi-config` and select the option to change your password.
+1) The disk image we share comes with the default RaspberryPi login details (user=pi, password=raspberry) and with ssh login enabled. This means that someone could log into your device and control it. You are strongly encouraged to change the Raspberry Pi user password from its default. To do this, when logged into your Pi type `sudo raspi-config` and select the option to change your password. NOTE: You are strongly advised to change your password once you have set up your device. Once you've followed the instructions to ssh into your device, type `sudo raspi-config` and select the option to change your password.
 
 2) Once set up on a Raspberry Pi, HappyBrackets runs a program that listens for incoming code commands. This exposes your Raspberry Pi to being hacked from anyone on the same local network, if they wished to do so, using the HappyBrackets library (you are sending code to the device, so they can too). As a simple measure, you should ensure that you operate on a closed network for which only you have access. However, as a security measure, the code being sent is encrypted, and you have the option to set your own matching passwords on the device and in the IntelliJ Plugin so that only your code can be sent (see [Configuring HappyBrackets](Configuring-HappyBrackets)). There is also an option in the HappyBrackets run.sh script that allows you to set the device *not* to listen for commands (useful if you have set a HappyBrackets action to autorun and don't need to live code the device), or to listen only to commands coming from localhost (useful when you are running the HappyBrackets client on your host computer). 
