@@ -9,9 +9,12 @@
 If you find that you have any red text indicating errors in your project, or if you are unable to run the programs, then the most likely reason for this is that IntelliJ is not configured with the correct Java Development Kit (even though you have installed it). This is a common problem on Windows. If this happens then go to the "File" menu and choose "Project Structure...". Under the "Project" tab there is a chooser to choose the Project SDK. You may need to select "New" and then "JDK". This will allow you to choose a folder where your Java 8 JDK lives.
 
 # Setting up your Raspberry Pi(s)
-There are two parts to setting up your Raspberry Pi. First is to install the software on the SD card, and the next is to make sure that your Raspberry Pi can connect to the network.
 
-## Option 1
+There are two parts to setting up your Raspberry Pi: 
+1. install the software on the SD card, then
+2. make sure that your Raspberry Pi can connect to the network.
+
+## Option 1 - Install software by flashing entire SD Card image
 
 Download our readymade disk image from http://www.happybrackets.net/downloads/. 
 
@@ -20,10 +23,10 @@ Flash this image onto a blank SD card using the instructions provided by Raspber
 WARNING! Follow the instructions very carefully as you can cause damage to your computer as listed in the instructions. 
 
 Your SD card must have at least 16GB capacity. 
-Your network settings will be automatically set to SSID: 'PINet' and password 'happybrackets'. See Option 2 of Connecting to the Network, below. 
+Your network settings will be automatically set to SSID: 'PINet' and password 'happybrackets'. See Option 2 of Connecting to the Network, below. You will not be able to edit these settings until you connect to the raspberry pi or plug in a keyboard and mouse. 
 
 
-## Option 2
+## Option 2 - Install software by running a script
 
 From an existing fresh Linux installation (eg. Raspbian and [NOOBS](https://www.raspberrypi.org/documentation/installation/noobs.md), which is a bit easier to flash to a disk), ensure you have an internet connection, then run the following two commands at the commandline:
 
@@ -31,16 +34,17 @@ From an existing fresh Linux installation (eg. Raspbian and [NOOBS](https://www.
 
 `bash setup-image.sh`
 
-NOTE: Do not use your only Raspberry Pi SD card as the changes made by the script may interact poorly with whatever custom setup you have for your system. However, it is designed to interact with a fresh NOOBS system relatively accurately. The script will eventually RENAME your Pi's hostname on its first restart. It may also affect your network settings.  
+NOTE: Do not use your only Raspberry Pi SD card as the changes made by the script may interact poorly with whatever custom setup you have for your system. We recommend a separate card to focus only on Happybrackets. The script is designed to interact with a fresh NOOBS system seamlessly. The script will eventually RENAME your Pi's hostname on its first restart. And it may also affect your network settings.  
 
-To setup a pi to automatically connect to a network 'PInet' with password 'happybrackets' get the 'interfaces' file and copy it to /etc/network` using the following commands:
+To setup a pi to automatically connect to a network 'PINet' with password 'happybrackets' get the 'interfaces' file and copy it to /etc/network` using the following commands:
 
 `wget --no-check-certificate -N https://raw.githubusercontent.com/orsjb/HappyBrackets/master/DeviceSetup/interfaces`
 
 `sudo mv interfaces /etc/network/interfaces`
 
 # Getting your device(s) on the network
-## Option 1
+
+## Option 1 - Connect to your device and edit settings 
 
 So you want to tell the device which network you want it to connect to. To connect to the device you will either have to connect it to a screen and keyboard, or connect the device to your network using an ethernet cable and then use the commandline to log into the device. 
 
@@ -73,13 +77,13 @@ This will give you an editor that allows you to edit your network interfaces con
 
 You can then edit the entries for wpa-ssid and wpa-psk accordingly. To save your changes, enter `control-x`, then press 'y' to confirm, and hit return. Restart the device without any wired network connection.
 
-## Option 2
+## Option 2 - Connect to your device by changing wifi router settings
 
 The device disk-image that is distributed is set up to default to the WiFi network "PINet" with password "happybrackets". To change this configuration might require you to use the device with a screen and keyboard OR connect using ethernet. 
 
-Alternatively, you could just create this network configuration on your phone or on a regular WiFi router by changing the WiFi network settings. The devices should all connect to this network automatically if the SSID is "PINet" with password "happybrackets". 
+Alternatively, you could just create this network configuration on your phone (personal hotspot) or on a regular WiFi router by changing the WiFi network settings. The devices will then all connect to this network automatically if the SSID is "PINet" with password "happybrackets". 
 
-NOTE ABOUT PHONES: If you are using an Android phone most of them will allow you to setup the SSID and password for a 'personal hotspot' (some will give more options than others). If you are using an **iOS phone** with a personal hotspot, you can change the password, but will **not** be allowed to edit the SSID, unless you change the whole name of the phone using iTunes. Once you do this, however, you should be able to use your iOS phone to act as a WiFi router to connect to your Pi. 
+NOTE ABOUT PHONES: If you are using an Android phone to connect to your Pi using a personal hotspot most of them will allow you to set both the SSID and password (some will give more options than others). If you are using an **iOS phone** with a personal hotspot, howeevr, you can change the password, but will **not** be allowed to edit the SSID on the phone itself. You will need to change the whole name of the phone using iTunes. Once you do this, however, you should be able to use your iOS phone to act as a WiFi router to connect to your Pi. 
 
 # Security Notes
 
