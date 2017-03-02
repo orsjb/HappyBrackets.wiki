@@ -22,7 +22,7 @@ Flash this image onto a blank SD card using the instructions provided by Raspber
 
 WARNING! Follow the instructions very carefully as you can cause damage to your computer as listed in the instructions. 
  
-Your network settings will be automatically set to SSID: 'PINet' and password 'happybrackets'. See Option 2 of Connecting to the Network, below. You will not be able to edit these settings until you connect to the raspberry pi or plug in a keyboard and mouse. 
+Your network settings will be automatically set to SSID: 'PINet' and password 'happybrackets'. See Option 2 of Connecting to the Network, below. You will not be able to edit these settings until you connect to the raspberry pi over ethernet or plug in a keyboard and monitor. 
 
 
 ## Option 2 - Install software by running a script
