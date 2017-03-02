@@ -21,8 +21,7 @@ Download our readymade disk image from http://www.happybrackets.net/downloads/.
 Flash this image onto a blank SD card using the instructions provided by Raspberry Pi [here] (https://www.raspberrypi.org/documentation/installation/installing-images/). Make sure you replace the name of the image they suggest (eg 'path_of_your_image.img') to flash with the image you've downloaded from us after it has been unzipped. 
 
 WARNING! Follow the instructions very carefully as you can cause damage to your computer as listed in the instructions. 
-
-Your SD card must have at least 16GB capacity. 
+ 
 Your network settings will be automatically set to SSID: 'PINet' and password 'happybrackets'. See Option 2 of Connecting to the Network, below. You will not be able to edit these settings until you connect to the raspberry pi or plug in a keyboard and mouse. 
 
 
