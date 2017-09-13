@@ -6,6 +6,7 @@ NOTE: A source of confusion is that there is a "HappyBrackets" IntelliJ project,
 
 # Dev Notes
 
+* Follow instructions to install Gradle for your system.
 * Gradle task "deploy" (called from within the HappyBrackets IntelliJ project folder) builds a single jar file called HB.jar which includes ALL Java classes including those from dependencies, runs tests, and generates Javadocs. It then compiles together all of the assets needed for the HappyBrackets Developer Kit, including copying HB.jar, javadocs, and the IntelliJ plugin to the required locations.
 * The IntelliJ Plugin can be built from the contextual menu on the plugin project file from within IntelliJ. The result is a zip file which users can import into their IntelliJ setup (you may need to call gradle deploy again once you've done this, to copy the plugin zip file over to the developer kit folder).
 * The scripts directory contains shell scripts for pushing elements onto devices.
