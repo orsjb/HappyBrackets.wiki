@@ -1,6 +1,6 @@
 Coding standard
 
-In order to quickly discriminate between  class names,  class methods, class variables and local variables. 
+In order to quickly differentiate between  class names,  class methods, class variables and local variables. 
 Additionally, this will prevent accidental errors caused by scope inaccuracies.
 
 Consider the following fragment where the variable someVariable exists as a class variable, a local variable, and as a parameter in a function
