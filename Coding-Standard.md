@@ -8,16 +8,16 @@ Consider the following fragment where the variable someVariable exists as a clas
     public class MyClassName {
       public Label showVariableLabel;
 
-      private String someVariable = "My Class Variable";
+     ** private String someVariable = "My Class Variable";**
 
       public void showClassScopeText(ActionEvent actionEvent) {
-        showVariableLabel.setText(someVariable);
+        **showVariableLabel.setText(someVariable);**
       }
 
       void displayLocalScopeInParameter(String someVariable) {
         // even though this next line of code is the same as that in function showClassScopeText,
         // it behaves differently and does not even generate a warning
-        showVariableLabel.setText(someVariable);
+        **showVariableLabel.setText(someVariable);**
       }
 
       public void showLocalScope(ActionEvent actionEvent) {
@@ -26,7 +26,7 @@ Consider the following fragment where the variable someVariable exists as a clas
 
         // even though this next line of code is the same as that in function showClassScopeText,
         // it behaves differently and does not even generate a warning
-        showVariableLabel.setText(someVariable);
+        **showVariableLabel.setText(someVariable);**
       }
 
       public void showVariableScope(ActionEvent actionEvent) {
@@ -34,7 +34,7 @@ Consider the following fragment where the variable someVariable exists as a clas
       }
     }
 
-The line  showVariableLabel.setText(someVariable) will behave differently just because the name 
+The line  **showVariableLabel.setText(someVariable)** will behave differently just because the name 
 
 
 
