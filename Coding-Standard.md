@@ -5,34 +5,34 @@ Additionally, this will prevent accidental errors caused by scope inaccuracies.
 
 Consider the following fragment where the variable someVariable exists as a class variable, a local variable, and as a parameter in a function
 
-public class MyClassName {
-    public Label showVariableLabel;
+    public class MyClassName {
+      public Label showVariableLabel;
 
-    private String someVariable = "My Class Variable";
+      private String someVariable = "My Class Variable";
 
-    public void showClassScopeText(ActionEvent actionEvent) {
+      public void showClassScopeText(ActionEvent actionEvent) {
         showVariableLabel.setText(someVariable);
-    }
+      }
 
-    void displayLocalScopeInParameter(String someVariable) {
+      void displayLocalScopeInParameter(String someVariable) {
         // even though this next line of code is the same as that in function showClassScopeText,
         // it behaves differently and does not even generate a warning
         showVariableLabel.setText(someVariable);
-    }
+      }
 
-    public void showLocalScope(ActionEvent actionEvent) {
+      public void showLocalScope(ActionEvent actionEvent) {
         // This is bad
         String someVariable = "Local Variable";
 
         // even though this next line of code is the same as that in function showClassScopeText,
         // it behaves differently and does not even generate a warning
         showVariableLabel.setText(someVariable);
-    }
+      }
 
-    public void showVariableScope(ActionEvent actionEvent) {
+      public void showVariableScope(ActionEvent actionEvent) {
         displayLocalScopeInParameter ("Function Parameter");
+      }
     }
-}
 
 The line  showVariableLabel.setText(someVariable) will behave differently just because the name 
 
