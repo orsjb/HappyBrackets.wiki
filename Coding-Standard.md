@@ -59,7 +59,12 @@ Class MyClass {
 };
 
 
-Intellij makes its function parameters in lowerCamelCase when it generates its own event handlers
+IntelliJ makes its function parameters in lowerCamelCase when it generates its own event handlers
 
-void showLocalScope(ActionEvent actionEvent)
+   void showLocalScope(ActionEvent actionEvent)
+
+Continue to use those and don't worry about changing those because they are very common. However, make sure that  use lowercase_parameters when you make your own events. Eg
+       public interface SocketAddressChangedListener{
+	public void socketChanged(InetAddress old_address, InetAddress new_address);
+    }
 
