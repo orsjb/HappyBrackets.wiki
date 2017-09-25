@@ -6,6 +6,7 @@ NOTE: A source of confusion is that there is a "HappyBrackets" IntelliJ project,
 
 # Dev Notes
 
+* Follow instructions to install Git on your system https://www.atlassian.com/git/tutorials/install-git
 * Follow instructions to install Gradle for your system. https://gradle.org/install/#manually
 
 * Gradle task "deploy" (called from within the HappyBrackets IntelliJ project folder) builds a single jar file called HB.jar which includes ALL Java classes including those from dependencies, runs tests, and generates Javadocs. It then compiles together all of the assets needed for the HappyBrackets Developer Kit, including copying HB.jar, javadocs, and the IntelliJ plugin to the required locations.
