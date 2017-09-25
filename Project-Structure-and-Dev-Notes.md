@@ -10,8 +10,8 @@ NOTE: A source of confusion is that there is a "HappyBrackets" IntelliJ project,
 
 * Follow instructions to install Gradle for your system. https://gradle.org/install/#manually
 
-* Building the Happy Brackets IntelliJ plugin will require that the project SDK for the plugin project be set to "IntelliJ Platform Plugin SDK". To set this, open the project, Select File->Project Structure
-![Project Plugin SDK](/images/intelij-plugin-project-settings.png)
+* Building the Happy Brackets IntelliJ plugin will require that the project SDK for the plugin project be set to "IntelliJ Platform Plugin SDK". To set this, open the project, Select File->Project Structure [[images/intelij-plugin-project-settings.png|Project Plugin SDK]]
+
 
 
 * Gradle task "deploy" (called from within the HappyBrackets IntelliJ project folder) builds a single jar file called HB.jar which includes ALL Java classes including those from dependencies, runs tests, and generates Javadocs. It then compiles together all of the assets needed for the HappyBrackets Developer Kit, including copying HB.jar, javadocs, and the IntelliJ plugin to the required locations.
