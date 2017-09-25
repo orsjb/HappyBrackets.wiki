@@ -6,7 +6,8 @@ NOTE: A source of confusion is that there is a "HappyBrackets" IntelliJ project,
 
 # Dev Notes
 
-* Follow instructions to install Gradle for your system.
+* Follow instructions to install Gradle for your system. https://gradle.org/install/#manually
+
 * Gradle task "deploy" (called from within the HappyBrackets IntelliJ project folder) builds a single jar file called HB.jar which includes ALL Java classes including those from dependencies, runs tests, and generates Javadocs. It then compiles together all of the assets needed for the HappyBrackets Developer Kit, including copying HB.jar, javadocs, and the IntelliJ plugin to the required locations.
 On your mac, you can do this by simply running the file called "gradle-deploy.command" without having to manually go to the terminal.
 
