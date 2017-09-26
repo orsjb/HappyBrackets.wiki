@@ -16,6 +16,7 @@
 **Developer Area:** If you are developing or hacking HappyBrackets under the hood.
 * [[Project Structure and Dev Notes]]
 * [[Coding-Standard]]
+* [[Debugging-Happy-Brackets]]
 * [[Roadmap]]
 * [[Developer FAQ]]
 * [[Notes on the Pi Setup]]
