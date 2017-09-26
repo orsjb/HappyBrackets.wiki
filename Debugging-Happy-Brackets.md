@@ -10,4 +10,6 @@ Program Arguments: buf=1024 sr=44100 bits=16 ins=0 outs=1 start=true access=loca
 Use Class Path of module: HappyBrackets_main
 
 Additionally, the working directory needs to be set to the absolute path of HappyBrackets folder inside the device folder. If this step is not followed, the Application will crash when trying to load the configuration file.
-[[images/debug-configuration.png|Debug Configuration]]
+
+[[images/debug-configuration.png|Build Plugin]]
+
