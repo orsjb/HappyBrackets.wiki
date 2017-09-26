@@ -13,3 +13,4 @@ Additionally, the working directory needs to be set to the absolute path of Happ
 
 [[images/debug-configuration.png|Build Plugin]]
 
+You can now debug by clicking Run->Debug from IDE Menu
