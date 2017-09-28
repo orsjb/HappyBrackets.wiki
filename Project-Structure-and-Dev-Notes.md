@@ -21,7 +21,7 @@ NOTE: A source of confusion is that there is a "HappyBrackets" IntelliJ project,
 
 On your mac, you can do this by simply running the file called "gradle-deploy.command" from the finder.
 
-* The IntelliJ Plugin can be built from the contextual menu on the plugin project file from within IntelliJ. The result is a zip file which users can import into their IntelliJ setup.
+* The IntelliJ Plugin can be built from the contextual menu on the plugin project file from within IntelliJ. The result is a zip file which users can import into their IntelliJ setup. Note that you must be connected to the internet to do this, otherwise, some online dependencies will fail
 
 [[images/build-plugin.png|Build Plugin]]
 
