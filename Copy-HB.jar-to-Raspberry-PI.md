@@ -9,3 +9,8 @@ For example, for my Pi, I enter the following
 scp HB.jar pi@hb-001d43801b7a.local:~/HappyBrackets
 
 When prompted, enter the password
+
+A script has been placed in the Devices script folder called "upload-jar.sh". Simply call this from the commandline using the device address as the parameter and the scp command will be performed.
+Eg
+
+upload-jar.sh hb-001d43801b7a.local
