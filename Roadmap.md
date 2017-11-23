@@ -1,4 +1,4 @@
-#V2 release: stability of existing features
+# V2 release: stability of existing features
  - remove non-stable features
  - prepare new disk image (HiFiBerry and non-HiFiBerry versions)
  - prepare new HappyBrackets Developer Kit
@@ -8,7 +8,7 @@
  - merge with master
  - remove encryption by default
 
-#V3 release: usability improvements
+# V3 release: usability improvements
  - cookbook of examples
  - improvement of GUI
  - non-code documentation in PDF format and possibly video
