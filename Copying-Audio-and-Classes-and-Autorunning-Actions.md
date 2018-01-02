@@ -12,7 +12,7 @@ or to copy an entire folder of audio:
 
 The user name here is ‘pi’, which is default for a Raspberry Pi, but may be different for your system. The device name used by HappyBrackets is of the form ‘hb-abcdef01234’ where the string after the hyphen is the device’s WiFi MAC address, with the usual colons removed. HappyBrackets auto-renames the device to this name.
 
-Following this, you will need to perform a sync to ensure the audio is completely written to the SD-Card on the PI. If you fail to do this, your SD-Card can become corrupt if you power off the device, requiring you to re-install the entire PI System from an image. You will need to [SSH](https://github.com/orsjb/HappyBrackets/wiki/Logging-into-the-device-via-SSH)into the device and type the command ‘sync’. 
+Following this, you will need to perform a sync to ensure the audio is completely written to the SD-Card on the PI. If you fail to do this, your SD-Card can become corrupt if you power off the device, requiring you to re-install the entire PI System from an image. You will need to [SSH](https://github.com/orsjb/HappyBrackets/wiki/Logging-into-the-device-via-SSH) into the device and type the command ‘sync’. 
 
 A convenience scripts has been created that enable you to send audio to your PI from your computer and perform the sync command to avoid the possible  SD-Card corruption. To send audio to your PI you can use the `send-audio.sh` script. Run the script, and you will be prompted for the parameters to add.
 
