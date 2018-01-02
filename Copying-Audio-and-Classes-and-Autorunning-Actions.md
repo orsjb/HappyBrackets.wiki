@@ -10,9 +10,13 @@ or to copy an entire folder of audio:
 
 `scp path/to/audio_folder pi@device_name.local:~/HappyBrackets/data/audio/`
 
+
 The user name here is ‘pi’, which is default for a Raspberry Pi, but may be different for your system. The device name used by HappyBrackets is of the form ‘hb-abcdef01234’ where the string after the hyphen is the device’s WiFi MAC address, with the usual colons removed. HappyBrackets auto-renames the device to this name.
 
-To read samples into HappyBrackets use the SampleManager:
+Convenience scripts have been created that enable you to get audio from your PI back you your computer or vice versa. To send audio to your PI you can use the `send-audio.sh` script, or tp retrieve audio from your PI, use `get-audio.sh`
+
+
+To read samples into HappyBrackets from your sketch, use the SampleManager:
 
 `SampleManager.sample(“mysound”, “data/audio/audio_file.wav”);`
 
