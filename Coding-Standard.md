@@ -1,6 +1,9 @@
 If you look at the following link, we can see that there is no difference between the naming of local variable with class variables
 http://www.oracle.com/technetwork/java/codeconventions-135099.html
 
+Also look at 
+https://docs.oracle.com/javase/specs/jls/se7/html/jls-6.html#jls-6.4
+
 Coding standard
 
 In order to quickly differentiate between  class names,  class methods, class variables and local variables. 
