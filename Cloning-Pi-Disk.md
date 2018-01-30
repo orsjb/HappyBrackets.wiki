@@ -20,3 +20,9 @@ Select the _file_, _device_, and click the _Write _button
 
 [[images/win32-disk-imager-write.png|Write image using Win32 Disk Imager]]
 
+## Writing Image to Rapsberry Pi using macOs
+Download [Etcher](https://etcher.io/) and install onto your computer
+Insert your SD Card into your computer, select the image file, and press _Flash_
+[[images/etcher-write.png|Write image using Etcher]]
+
+
