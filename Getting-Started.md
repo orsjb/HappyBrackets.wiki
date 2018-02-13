@@ -43,12 +43,26 @@ Select _JDK_ option
 Navigate to the path where the SDK is installed.
 [[images/setup/intellij/mac-java-SDK-2.png|Intellij Configure JDK 5]]
 
+on a windows machine, it may look like this.
+[[images/setup/intellij/jdk-5.png|Intellij Configure PC JDK 5]]
+
 After selecting the folder, click the _Apply_ button, followed by _OK_.
 [[images/setup/intellij/mac-java-SDK-3.png|Intellij Configure JDK 6]]
 
 ## Configure HappyBrackets IntelliJ Plugin
+Select _PLugins_ from the _Configure_ dropdown
+[[images/setup/intellij/plugin-1.png|Intellij Configure Plugin 1]]
 
-3. Install the plugin: From IntelliJ, go to Preferences, then Plugins, then choose "Install plugin from disk", select the file "HappyBrackets_IntelliJ_Plugin.zip" from within the HappyBrackets Developer Kit folder. Restart IntelliJ. More detailed installation and usage instructions are [here](Using-the-HappyBrackets-IntelliJ-Plugin).
+Click _Install plugin from disk_
+[[images/setup/intellij/plugin-2.png|Intellij Configure Plugin 2]]
+
+Select the file "HappyBrackets_IntelliJ_Plugin.zip" from within the HappyBrackets Developer Kit folder, and then click _OK_. 
+[[images/setup/intellij/plugin-3.png|Intellij Configure Plugin 3]]
+
+Restart IntelliJ. More detailed installation and usage instructions are [here](Using-the-HappyBrackets-IntelliJ-Plugin).
+
+[[images/setup/intellij/plugin-4.png|Intellij Configure Plugin 4]]
+
 4. Open the project folder: From IntelliJ, select Open, and select the folder "HappyBrackets Project" which lives within the "HappyBrackets Developer Kit" folder. 
 
 If you find that you have any red text indicating errors in your project, or if you are unable to run the programs, then the most likely reason for this is that IntelliJ is not configured with the correct Java Development Kit (even though you have installed it). This is a common problem on Windows. If this happens then go to the "File" menu and choose "Project Structure...". Under the "Project" tab there is a chooser to choose the Project SDK. You may need to select "New" and then "JDK". This will allow you to choose a folder where your Java 8 JDK lives.
