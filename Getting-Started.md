@@ -1,8 +1,53 @@
 # Setting up your computer
+## Java 8 development kit
 
-0. Make sure the Oracle Java 8 development kit (JDK8) is installed. At a terminal you can type "java -version" to see if it is installed. If you see something like "java version "1.8.0_91"" returned then you're good (don't worry about the last two numbers, or if you have a later version). If not head to the [Oracle JDK8 download page](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) and follow the installation instructions.
-1. Download and install [IntelliJ IDEA](https://www.jetbrains.com/idea/). This is the Java development environment that HappyBrackets integrates with via its plugin.
-2. Download the [HappyBrackets Developer Kit](http://www.happybrackets.net/downloads/HappyBracketsDeveloperKit.zip), unzip it, and put it somewhere permanent (e.g., in your Home folder or Documents folder). This contains the HappyBrackets plugin, an IntelliJ project containing examples, and a mirror of the project folder stored on the client devices.
+Make sure the Oracle Java 8 development kit (JDK8) is installed. At a terminal you can type "java -version" to see if it is installed. 
+[[images/setup/java/mac-java-env.png|Mac Terminal]]
+
+If you see something like "java version "1.8.0_91"" returned then you're good (don't worry about the last two numbers, or if you have a later version). 
+
+If not head to the [Oracle JDK8 download page](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) and follow the installation instructions.
+
+## Intellij IDEA
+Download and install [IntelliJ IDEA](https://www.jetbrains.com/idea/). This is the Java development environment that HappyBrackets integrates with via its plugin. When you get to the download page, select the Free Community version
+
+[[images/setup/intellij/download-intellij.png|Intellij IDEA Download Page]]
+
+## Download HappyBrackets HappyBrackets Developer Kit
+
+Download the [HappyBrackets Developer Kit](http://www.happybrackets.net/downloads/HappyBracketsDeveloperKit.zip), unzip it, and put it somewhere permanent (e.g., in your Home folder or Documents folder). This contains the HappyBrackets plugin, an IntelliJ project containing examples, and a mirror of the project folder stored on the client devices.
+
+## Configure IntelliJ IDEA
+The IntelliJ package needs to be configured before you can develop on it. This involves two steps. First, you need to configure IntelliJ to work with the Java Development Kit. Second, you need to install the HappyBrackets Plugin.
+
+### Configure JDK 8
+We need to configure Intellij so it will know where to load the Java 8 SDK.
+
+Start IntelliJ and close any projects if you had opened or created one.
+
+From the _Configure_ dropdown, select _Project Defaults_ and then _Project Structure_.
+[[images/setup/intellij/jdk-1.png|Intellij Configure JDK 1]]
+
+See if the JDK has been automatically detected by Intellij. Click _SDK's_ under the _Platform Settings_ section and check that you have _1.8_ installed, as shown in the image below. If it is not, we will need to configure this.
+
+[[images/setup/intellij/mac-java-SDK.png|Intellij Configure JDK 2]]
+
+If _1.8_ was not displayed, click on the _+ (Add New SDK)_ button.
+
+[[images/setup/intellij/jdk-3.png|Intellij Configure JDK 3]]
+
+Select _JDK_ option
+
+[[images/setup/intellij/jdk-4.png|Intellij Configure JDK 4]]
+
+Navigate to the path where the SDK is installed.
+[[images/setup/intellij/mac-java-SDK-2.png|Intellij Configure JDK 5]]
+
+After selecting the folder, click the _Apply_ button, followed by _OK_.
+[[images/setup/intellij/mac-java-SDK-3.png|Intellij Configure JDK 6]]
+
+## Configure HappyBrackets IntelliJ Plugin
+
 3. Install the plugin: From IntelliJ, go to Preferences, then Plugins, then choose "Install plugin from disk", select the file "HappyBrackets_IntelliJ_Plugin.zip" from within the HappyBrackets Developer Kit folder. Restart IntelliJ. More detailed installation and usage instructions are [here](Using-the-HappyBrackets-IntelliJ-Plugin).
 4. Open the project folder: From IntelliJ, select Open, and select the folder "HappyBrackets Project" which lives within the "HappyBrackets Developer Kit" folder. 
 
