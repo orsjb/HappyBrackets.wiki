@@ -20,7 +20,7 @@ Download the [HappyBrackets Developer Kit](http://www.happybrackets.net/download
 ## Configure IntelliJ IDEA
 The IntelliJ package needs to be configured before you can develop on it. This involves two steps. First, you need to configure IntelliJ to work with the Java Development Kit. Second, you need to install the HappyBrackets Plugin.
 
-### Configure JDK 8
+### Configure JDK 8 on IntelliJ
 We need to configure Intellij so it will know where to load the Java 8 SDK.
 
 Start IntelliJ and close any projects if you had opened or created one.
@@ -77,38 +77,21 @@ There are two parts to setting up your Raspberry Pi:
 1. install the software on the SD card, then
 2. make sure that your Raspberry Pi can connect to the network.
 
-## Option 1 - Install software by flashing entire SD Card image
+## Install software by flashing entire SD Card image
+### Download Raspberry PI Image
+Download our ready made [HappyBrackets PI Disk Image](http://www.happybrackets.net/downloads/happy-brackets-image.php)
 
-Download our readymade disk image from http://www.happybrackets.net/downloads/. 
+Unzip the file so it will have a .img extension.
 
-Flash this image onto a blank SD card using the instructions provided by Raspberry Pi [here] (https://www.raspberrypi.org/documentation/installation/installing-images/). Make sure you replace the name of the image they suggest (eg 'path_of_your_image.img') to flash with the image you've downloaded from us after it has been unzipped. 
+### Flash the Image to SD card
+Download [Etcher](https://etcher.io/) and install onto your computer
+Insert your SD Card into your computer, select the image file that you downloaded, and press _Flash_
+[[images/etcher-write.png|Write image using Etcher]] 
 
-WARNING! Follow the instructions very carefully as you can cause damage to your computer as listed in the instructions. 
+WARNING! Make sure you are flashing the SD Card and not a hard drive on your computer
  
 Your network settings will be automatically set to SSID: 'PINet' and password 'happybrackets'. See Option 2 of Connecting to the Network, below. You will not be able to edit these settings until you connect to the raspberry pi over ethernet or plug in a keyboard and monitor. 
 
-
-## Option 2 - Install software by running a script
-
-From an existing fresh Linux installation (eg. Raspbian and [NOOBS](https://www.raspberrypi.org/documentation/installation/noobs.md), which is a bit easier to flash to a disk), ensure you have an internet connection, then run the following two commands at the commandline:
-
-`wget --no-check-certificate -N https://raw.githubusercontent.com/orsjb/HappyBrackets/master/DeviceSetup/setup-image.sh`
-
-`bash setup-image.sh`
-
-NOTE: Do not use your only Raspberry Pi SD card as the changes made by the script may interact poorly with whatever custom setup you have for your system. We recommend a separate card to focus only on Happybrackets. The script is designed to interact with a fresh NOOBS system seamlessly. The script will eventually RENAME your Pi's hostname on its first restart. And it may also affect your network settings.  
-
-To setup a pi to automatically connect to a network 'PINet' with password 'happybrackets' get the 'interfaces' file and copy it to /etc/network` using the following commands:
-
-`wget --no-check-certificate -N https://raw.githubusercontent.com/orsjb/HappyBrackets/master/DeviceSetup/interfaces`
-
-`sudo mv interfaces /etc/network/interfaces`
-
-# Getting your device(s) on the network
-
-## Option 1 - Connect to your device and edit settings 
-
-So you want to tell the device which network you want it to connect to. To connect to the device you will either have to connect it to a screen and keyboard, or connect the device to your network using an ethernet cable and then use the commandline to log into the device. 
 
 ### Connecting to the device via ethernet
 
