@@ -8,7 +8,7 @@ There are two parts to setting up your Raspberry Pi:
 ### Download Raspberry PI Image
 Download our ready made [HappyBrackets PI Disk Image](http://www.happybrackets.net/downloads/happy-brackets-image.php)
 
-Unzip the file so it will have a .img extension.
+Unzip the file so it will have an _.img_ extension.
 
 ### Flash the Image to SD card
 Download [Etcher](https://etcher.io/) and install onto your computer
