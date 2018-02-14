@@ -15,7 +15,7 @@ Download and install [IntelliJ IDEA](https://www.jetbrains.com/idea/). This is t
 
 ## Download HappyBrackets HappyBrackets Developer Kit
 
-Download the [HappyBrackets Developer Kit](http://www.happybrackets.net/downloads/HappyBracketsDeveloperKit.zip), unzip it, and put it somewhere permanent (e.g., in your Home folder or Documents folder). This contains the HappyBrackets plugin, an IntelliJ project containing examples, and a mirror of the project folder stored on the client devices.
+Download the [HappyBrackets Developer Kit](http://www.happybrackets.net/downloads/happy-brackets-sdk.php), unzip it, and put it somewhere permanent (e.g., in your Home folder or Documents folder). This contains the HappyBrackets plugin, an IntelliJ project containing examples, and a mirror of the project folder stored on the client devices.
 
 ## Configure IntelliJ IDEA
 The IntelliJ package needs to be configured before you can develop on it. This involves two steps. First, you need to configure IntelliJ to work with the Java Development Kit. Second, you need to install the HappyBrackets Plugin.
