@@ -1,7 +1,7 @@
 In order to get started, you need to first setup your computer, and then configure your RaspberryPi.
 
 # Setting up your computer
-Follow the instructions at [Setting-Up-Your-Computer-for-HappyBrackets](Setting-Up-Your-Computer-for-HappyBrackets)
+Follow the instructions at [Setting Up Your Computer for HappyBrackets](Setting-Up-Your-Computer-for-HappyBrackets)
 
 # Setting up your Raspberry Pi(s)
-Follow the instructions at [Setting-Up-Your-Raspberry-PI](Setting-Up-Your-Raspberry-PI)
+Follow the instructions at [Setting Up Your Raspberry PI](Setting-Up-Your-Raspberry-PI)
