@@ -1,4 +1,4 @@
-## Intellij IDEA
+## Installing IntelliJ IDEA
 After setting up the Java 8 SDK, you need to install IntelliJ IDEA. This is the Java development environment that HappyBrackets integrates with via its plugin.
 
 Download and install [IntelliJ IDEA](https://www.jetbrains.com/idea/).  When you get to the download page, select the Free Community version
@@ -37,4 +37,4 @@ on a windows machine, it may look like this.
 After selecting the folder, click the _Apply_ button, followed by _OK_.
 [[images/setup/intellij/mac-java-SDK-3.png|Intellij Configure JDK 6]]
 
-[<< Prev. Installing Java 8 SDK](Install-JAVA-8-SDK)   
+[<< Prev. Installing Java 8 SDK](Install-JAVA-8-SDK) . [Install HappyBrackets Plugin](Install-HappyBrackets-Plugin)
