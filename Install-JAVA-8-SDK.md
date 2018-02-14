@@ -8,4 +8,4 @@ If you see something like "java version "1.8.0_91"" returned then you're good (d
 If not head to the [Oracle JDK8 download page](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) and follow the installation instructions.
 
 
-[<< Getting Started](Setting-Up-Your-Computer-for-HappyBrackets) . [Install IntelliJ IDEA >>](Install-IntelliJ-IDEA)
+[<< Prev. Getting Started](Setting-Up-Your-Computer-for-HappyBrackets) . [Next Install IntelliJ IDEA >>](Install-IntelliJ-IDEA)
