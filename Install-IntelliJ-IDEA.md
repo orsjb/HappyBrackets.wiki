@@ -5,4 +5,36 @@ Download and install [IntelliJ IDEA](https://www.jetbrains.com/idea/).  When you
 
 [[images/setup/intellij/download-intellij.png|Intellij IDEA Download Page]]
 
-[<< Installing Java 8 SDK](Install-JAVA-8-SDK)   
+## Configure IntelliJ IDEA
+The IntelliJ package needs to be configured before you can develop on it. This involves two steps. First, you need to configure IntelliJ to work with the Java Development Kit. Second, you need to install the HappyBrackets Plugin.
+
+### Configure JDK 8 on IntelliJ
+We need to configure Intellij so it will know where to load the Java 8 SDK.
+
+Start IntelliJ and close any projects if you had opened or created one.
+
+From the _Configure_ dropdown, select _Project Defaults_ and then _Project Structure_.
+[[images/setup/intellij/jdk-1.png|Intellij Configure JDK 1]]
+
+See if the JDK has been automatically detected by Intellij. Click _SDK's_ under the _Platform Settings_ section and check that you have _1.8_ installed, as shown in the image below. If it is not, we will need to configure this.
+
+[[images/setup/intellij/mac-java-SDK.png|Intellij Configure JDK 2]]
+
+If _1.8_ was not displayed, click on the _+ (Add New SDK)_ button.
+
+[[images/setup/intellij/jdk-3.png|Intellij Configure JDK 3]]
+
+Select _JDK_ option
+
+[[images/setup/intellij/jdk-4.png|Intellij Configure JDK 4]]
+
+Navigate to the path where the SDK is installed.
+[[images/setup/intellij/mac-java-SDK-2.png|Intellij Configure JDK 5]]
+
+on a windows machine, it may look like this.
+[[images/setup/intellij/jdk-5.png|Intellij Configure PC JDK 5]]
+
+After selecting the folder, click the _Apply_ button, followed by _OK_.
+[[images/setup/intellij/mac-java-SDK-3.png|Intellij Configure JDK 6]]
+
+[<< Prev. Installing Java 8 SDK](Install-JAVA-8-SDK)   
