@@ -92,12 +92,25 @@ WARNING! Make sure you are flashing the SD Card and not a hard drive on your com
  
 Your network settings will be automatically set to SSID: 'PINet' and password 'happybrackets'. See Option 2 of Connecting to the Network, below. You will not be able to edit these settings until you connect to the raspberry pi over ethernet or plug in a keyboard and monitor. 
 
+## Connecting to your device
+You can connect to your Raspberry PI using either WiFi or Ethernet.
 
-### Connecting to the device via ethernet
+### Connecting to the device via Ethernet
+This assumes you have a standard home WiFi router, or similar, with two or more Ethernet sockets on it. Plug your device into your router using an Ethernet. Make sure your computer is connected to this router over WiFi or Ethernet. 
 
-NOTE: even if you are connecting via Ethernet you will need to have your WiFi dongle plugged in (included on Raspberry Pi 3). This is because the device uses the WiFi MAC address to generate the unique hostname it will use to identify itself.
+If you are using Windows, we recommend that you install Git For Windows (https://gitforwindows.org/) as this will give you all the SSH functionality required to communicate with the PI.
 
-This assumes you have a standard home WiFi router, or similar, with two or more ethernet sockets on it. Plug your device into your router via ethernet. Make sure your computer is connected to the router over WiFi or ethernet. If you are on a Mac or Windows/Linux machine that has zeroconf (bonjour) set up then your device should appear under Network. The device name will be something like "hb-0ab69495fe15". To remotely log into the device, open a terminal window (Mac/Linux) and type `ssh pi@hb-0ab69495fe15.local`. When prompted for a password, enter raspberry. You should then be logged into the device.
+Start IntelliJ and open the HappyBrackets Project. The device should appear on the bottom in the plugin tool window.
+[[images/setup/ethernet/connect-1.png|Connect PI 1]]
+
+Right click on one of the grey buttons and a popup menu will appear. Select the _Copy SSH hb-xxxxx to clipboard_ menu item. Note that the name of the device may be different. The SSH command has just been pasted to the clipboard.
+[[images/setup/ethernet/connect-2.png|Connect PI 2]]
+
+If you are using a Mac, open a terminal window and paste the clipboard to the screen. If you are using Windows, run Git Bash and paste. The command will be pasted on your screen. Note that the numbers after _pi_ will be different.
+[[images/setup/ethernet/connect-3.png|Connect PI 3]]
+
+When prompted for a password, enter raspberry. You should then be logged into the device.
+[[images/setup/ethernet/connect-4.png|Connect PI 4]]
 
 ### Changing the WiFi configuration
 
@@ -120,11 +133,13 @@ This will give you an editor that allows you to edit your network interfaces con
          wpa-psk "happybrackets"
 
 
+[[images/setup/ethernet/connect-5.png|Connect PI 5]]
+
 You can then edit the entries for wpa-ssid and wpa-psk accordingly. To save your changes, enter `control-x`, then press 'y' to confirm, and hit return. Restart the device without any wired network connection.
 
-## Option 2 - Connect to your device by changing wifi router settings
+### Connect to your device by changing WiFi router settings
 
-The device disk-image that is distributed is set up to default to the WiFi network "PINet" with password "happybrackets". To change this configuration might require you to use the device with a screen and keyboard OR connect using ethernet. 
+The device disk-image that is distributed is set up to default to the WiFi network "PINet" with password "happybrackets". To change this configuration might require you to use the device with a screen and keyboard OR connect using Ethernet. 
 
 Alternatively, you could just create this network configuration on your phone (personal hotspot) or on a regular WiFi router by changing the WiFi network settings. The devices will then all connect to this network automatically if the SSID is "PINet" with password "happybrackets". 
 
