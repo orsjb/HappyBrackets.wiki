@@ -63,9 +63,13 @@ Restart IntelliJ. More detailed installation and usage instructions are [here](U
 
 [[images/setup/intellij/plugin-4.png|Intellij Configure Plugin 4]]
 
-4. Open the project folder: From IntelliJ, select Open, and select the folder "HappyBrackets Project" which lives within the "HappyBrackets Developer Kit" folder. 
+## Open HappyBbackets Project
+From IntelliJ File menu, go to the folder called HappyBrackets Project and press Open. DO NOT select HappyBrackets Project.iml.
 
-If you find that you have any red text indicating errors in your project, or if you are unable to run the programs, then the most likely reason for this is that IntelliJ is not configured with the correct Java Development Kit (even though you have installed it). This is a common problem on Windows. If this happens then go to the "File" menu and choose "Project Structure...". Under the "Project" tab there is a chooser to choose the Project SDK. You may need to select "New" and then "JDK". This will allow you to choose a folder where your Java 8 JDK lives.
+[[images/open-project.png|Open Project]]
+
+After opening, you should see the Plugin Displayed on the right and a menu giving you access to the examples
+[[images/project-opened.png|Open Project]]
 
 # Setting up your Raspberry Pi(s)
 
