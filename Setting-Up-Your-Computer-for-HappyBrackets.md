@@ -6,6 +6,8 @@ Setting your computer up to run HappyBrackets is basically three steps.
 
 [Downloading and installing the HappyBrackets development kit](Install-HappyBrackets-Plugin)
 
+***
+
 [Next >>](Install-JAVA-8-SDK)
 
 
