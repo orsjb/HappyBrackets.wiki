@@ -9,3 +9,6 @@ If not head to the [Oracle JDK8 download page](http://www.oracle.com/technetwork
 
 
 [<< Previous](Setting-Up-Your-Computer-for-HappyBrackets)  [Next >>](Install-IntelliJ-IDEA)
+
+See also
+[Setting up your computer](Setting-Up-Your-Computer-for-HappyBrackets)
