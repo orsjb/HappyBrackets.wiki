@@ -3,7 +3,7 @@
 Download the [HappyBrackets Developer Kit](http://www.happybrackets.net/downloads/happy-brackets-sdk.php), unzip it, and put it somewhere permanent (e.g., in your Home folder or Documents folder). This contains the HappyBrackets plugin, an IntelliJ project containing examples, and a mirror of the project folder stored on the client devices.
 
 ## Configure HappyBrackets IntelliJ Plugin
-Select _PLugins_ from the _Configure_ dropdown
+Select _Plugins_ from the _Configure_ dropdown
 [[images/setup/intellij/plugin-1.png|Intellij Configure Plugin 1]]
 
 Click _Install plugin from disk_
