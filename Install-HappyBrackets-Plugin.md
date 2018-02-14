@@ -24,4 +24,4 @@ From IntelliJ File menu, go to the folder called HappyBrackets Project and press
 After opening, you should see the Plugin Displayed on the right and a menu giving you access to the examples
 [[images/project-opened.png|Open Project]]
 
-[<< Prev. Installing IntelliJ IDEA](Install-IntelliJ-IDEA) . [Next Setting up your Raspberry PI >>](Setting-Up-Your-Raspberry-PI)
+[<< Previous](Install-IntelliJ-IDEA) . [Next >>](Setting-Up-Your-Raspberry-PI)
