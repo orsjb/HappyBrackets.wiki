@@ -37,6 +37,8 @@ on a windows machine, it may look like this.
 After selecting the folder, click the _Apply_ button, followed by _OK_.
 [[images/setup/intellij/mac-java-SDK-3.png|Intellij Configure JDK 6]]
 
+***
+
 [<< Previous](Install-JAVA-8-SDK)  [Next >>](Install-HappyBrackets-Plugin)
 
 See also
