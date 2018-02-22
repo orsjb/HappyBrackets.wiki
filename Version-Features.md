@@ -3,16 +3,16 @@ D = Device. Only specific to Device
 F = Required in flash
 PD - Both plugin and Device
 
-V 2.0.3 (PD)
+## V 2.0.3 (PD)
 Added Scale Function utility to sensor to enable simple scaling of sensor values
 
-V 2.0.2 (P)
+## V 2.0.2 (P)
 Added ability to set wireless network settings with a script (P)
 Added ability to send classes to device from context menu (P)
 Changed config path so we use build/production/$PROJECT_NAME (P)
 Changed display of simulated inputs from "Debug" to "Simulator" (P)
 
-V 2.0.1 (PD)
+## V 2.0.1 (PD)
 Corrected run script so program error (eg e.printStackTrace) is written to log (D) - note that an upgraded flash would be required
 Added project aware example menus (P)
 
