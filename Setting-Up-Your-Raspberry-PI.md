@@ -34,10 +34,7 @@ You will first need to connect to your device using Ethernet.
 
 If you are using Windows, we recommend that you install Git For Windows (https://gitforwindows.org/) as this will give you all the SSH functionality required to communicate with the PI.  
 
-You can change the wireless setting manually or with a script. The advantage of using the script is that you can quickly and easily change the configuration of multiple devices without having to edit each file on each device manually.
-
-Start IntelliJ and open the HappyBrackets Project. The device should appear on the bottom in the plugin tool window.
-[[images/setup/ethernet/connect-1.png|Connect PI 1]]
+You can change the wireless setting manually or with a script. The advantage of using the script is that you can quickly and easily change the configuration of multiple devices without having to edit the configuration file on each device manually.
 
 ### Changing the settings via a script.
 
