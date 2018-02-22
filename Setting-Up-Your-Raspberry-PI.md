@@ -64,8 +64,46 @@ First, right click on the _config_ folder in the IntelliJ IDE and select _Show i
 Next, right click on _config_ in Explorer and click _Git Bash Here_.
 [[images/setup/ethernet/connect-git-2.png|Git 2]]
 
-A Bash terminal will be loaded. At the command prompt, type `./upload-network.sh`.
+A Bash terminal will be loaded. At the command prompt, type `./upload-network.sh` and press _Enter_.
+
 [[images/setup/ethernet/connect-git-3.png|Git 3]]
+
+The script will start.
+[[images/setup/ethernet/connect-git-4.png|Git 4]]
+
+### Entering script variables.
+During the script, you will be prompted to enter the _Device Name_, the _Wireless Network Name_ and the _Wireless Network Password_.
+
+When prompted to enter the Device Name, right click on the _B_ button for the device, which will display a context menu. Click the _Copy XXX.XXX.XXX.XXX to clipboard_ menu item (note that the value XXX.XXX.XXX.XXX will be the address detected).
+
+[[images/setup/ethernet/network-1.png|Network 1]]
+
+Paste this value into the script and press _Enter_.
+[[images/setup/ethernet/network-2.png|Network 2]]
+
+Next, you will be prompted for the _Wireless Network Name_. Enter the name of your network.
+
+[[images/setup/ethernet/network-3.png|Network 3]]
+
+Next, you will be prompted for the _Wireless Network Password_. Enter the password of your network.
+
+[[images/setup/ethernet/network-4.png|Network 4]]
+
+The script will start a secure file transfer to change the settings on your device. This will require that you enter the password of your Raspberry PI. These are configured by default with the password of _raspberry_.
+
+[[images/setup/ethernet/network-5.png|Network 5]]
+
+
+After the file transfer is complete, you will be prompted to enter the device password again. Use the default password of _raspberry_.
+
+[[images/setup/ethernet/network-6.png|Network 6]]
+
+Your device will not automatically try to connect to the network without you even requiring to reboot the device.  
+
+You will then be prompted as to whether you would like to send the same wireless network settings to another device.
+[[images/setup/ethernet/network-7.png|Network 7]]
+
+If you enter _Y_, you will be prompted for the device name of the next device you want to program. Simply plug the next PI you want to program into your Ethernet network and it will appear in IntelliJ. Simply copy the name as previously to the clipboard and paste into the script. You will not need to enter the network details again.
 
 
 ### Changing the settings Manually
