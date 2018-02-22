@@ -1,8 +1,12 @@
-P = Plugin. Only specific to plugin
-D = Device. Only specific to Device
-F = Required in flash
-PD - Both plugin and Device
+**P**= Plugin. Only specific to plugin
 
+**D** = Device. Only specific to Device
+
+**F** = Required in flash
+
+**PD** - Both plugin and Device
+
+# History
 ## V 2.0.3 (PD)
 Added Scale Function utility to sensor to enable simple scaling of sensor values
 
