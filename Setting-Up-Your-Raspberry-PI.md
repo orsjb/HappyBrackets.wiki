@@ -25,11 +25,50 @@ You can connect to your Raspberry PI using either WiFi or Ethernet.
 ### Connecting to the device via Ethernet
 This assumes you have a standard home WiFi router, or similar, with two or more Ethernet sockets on it. Plug your device into your router using an Ethernet. Make sure your computer is connected to this router over WiFi or Ethernet. 
 
-If you are using Windows, we recommend that you install Git For Windows (https://gitforwindows.org/) as this will give you all the SSH functionality required to communicate with the PI.
+Start IntelliJ and open the HappyBrackets Project. The device should appear on the bottom in the plugin tool window.
+[[images/setup/ethernet/connect-1.png|Connect PI 1]]
+
+
+### Changing the WiFi configuration
+You will first need to connect to your device using Ethernet.
+
+If you are using Windows, we recommend that you install Git For Windows (https://gitforwindows.org/) as this will give you all the SSH functionality required to communicate with the PI.  
+
+You can change the wireless setting manually or with a script. The advantage of using the script is that you can quickly and easily change the configuration of multiple devices without having to edit each file on each device manually.
 
 Start IntelliJ and open the HappyBrackets Project. The device should appear on the bottom in the plugin tool window.
 [[images/setup/ethernet/connect-1.png|Connect PI 1]]
 
+### Changing the settings via a script.
+
+First you need to start the script. The two sections show starting the script on a Mac and on Windows. After this, we will show you how to send the new configuration.
+
+### Start script on a Macintosh
+
+If you are using a Mac, right click on the file _upload-network.command_ in the _config_ folder from the IntelliJ IDE and click _Reveal in Finder_.
+
+[[images/setup/ethernet/mac-script-1.png|Mac Script 1]]
+
+The file should be displayed. 
+[[images/setup/ethernet/mac-script-2.png|Mac Script 2]]
+
+If you double click the file, the script should start.
+
+[[images/setup/ethernet/mac-script-3.png|Mac Script 3]]
+
+
+### Start Script on Windows
+First, right click on the _config_ folder in the IntelliJ IDE and select _Show in Explorer_.
+[[images/setup/ethernet/connect-git-1.png|Git 1]]
+
+Next, right click on _config_ in Explorer and click _Git Bash Here_.
+[[images/setup/ethernet/connect-git-2.png|Git 2]]
+
+A Bash terminal will be loaded. At the command prompt, type `./upload-network.sh`.
+[[images/setup/ethernet/connect-git-3.png|Git 3]]
+
+
+### Changing the settings Manually
 Right click on one of the grey buttons and a popup menu will appear. Select the _Copy SSH hb-xxxxx to clipboard_ menu item. Note that the name of the device may be different. The SSH command has just been pasted to the clipboard.
 [[images/setup/ethernet/connect-2.png|Connect PI 2]]
 
@@ -38,8 +77,6 @@ If you are using a Mac, open a terminal window and paste the clipboard to the sc
 
 When prompted for a password, enter raspberry. You should then be logged into the device.
 [[images/setup/ethernet/connect-4.png|Connect PI 4]]
-
-### Changing the WiFi configuration
 
 If you are editing the settings directly, using a screen and keyboard, log in when prompted with username pi and password raspberry.
  
@@ -56,8 +93,8 @@ This will give you an editor that allows you to edit your network interfaces con
     auto wlan0
    
     iface wlan0 inet dhcp
-         wpa-ssid "PINet"
-         wpa-psk "happybrackets"
+    wpa-ssid "PINet"
+    wpa-psk "happybrackets"
 
 
 [[images/setup/ethernet/connect-5.png|Connect PI 5]]
@@ -70,7 +107,7 @@ The device disk-image that is distributed is set up to default to the WiFi netwo
 
 Alternatively, you could just create this network configuration on your phone (personal hotspot) or on a regular WiFi router by changing the WiFi network settings. The devices will then all connect to this network automatically if the SSID is "PINet" with password "happybrackets". 
 
-NOTE ABOUT PHONES: If you are using an Android phone to connect to your Pi using a personal hotspot most of them will allow you to set both the SSID and password (some will give more options than others). If you are using an **iOS phone** with a personal hotspot, howeevr, you can change the password, but will **not** be allowed to edit the SSID on the phone itself. You will need to change the whole name of the phone using iTunes. Once you do this, however, you should be able to use your iOS phone to act as a WiFi router to connect to your Pi. 
+NOTE ABOUT PHONES: If you are using an Android phone to connect to your Pi using a personal hotspot most of them will allow you to set both the SSID and password (some will give more options than others). If you are using an **iOS phone** with a personal hotspot, however, you can change the password, but will **not** be allowed to edit the SSID on the phone itself. You will need to change the whole name of the phone using iTunes. Once you do this, however, you should be able to use your iOS phone to act as a WiFi router to connect to your Pi. 
 
 # Security Notes
 
