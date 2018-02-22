@@ -71,7 +71,7 @@ The script will start.
 ### Entering script variables.
 During the script, you will be prompted to enter the _Device Name_, the _Wireless Network Name_ and the _Wireless Network Password_.
 
-When prompted to enter the Device Name, right click on the _B_ button for the device, which will display a context menu. Click the _Copy XXX.XXX.XXX.XXX to clipboard_ menu item (note that the value XXX.XXX.XXX.XXX will be the address detected).
+When prompted to enter the Device Name, right click on the _B_ button in IntelliJ for the device, which will display a context menu. Click the _Copy XXX.XXX.XXX.XXX to clipboard_ menu item (note that the value XXX.XXX.XXX.XXX will be the address detected).
 
 [[images/setup/ethernet/network-1.png|Network 1]]
 
@@ -95,7 +95,7 @@ After the file transfer is complete, you will be prompted to enter the device pa
 
 [[images/setup/ethernet/network-6.png|Network 6]]
 
-Your device will not automatically try to connect to the network without you even requiring to reboot the device.  
+Your device will now automatically try to connect to the network without you even requiring to reboot the device.  
 
 You will then be prompted as to whether you would like to send the same wireless network settings to another device.
 [[images/setup/ethernet/network-7.png|Network 7]]
