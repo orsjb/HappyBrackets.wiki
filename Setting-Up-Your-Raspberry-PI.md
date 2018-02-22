@@ -47,6 +47,7 @@ If you are using a Mac, right click on the file _upload-network.command_ in the 
 [[images/setup/ethernet/mac-script-1.png|Mac Script 1]]
 
 The file should be displayed. 
+
 [[images/setup/ethernet/mac-script-2.png|Mac Script 2]]
 
 If you double click the file, the script should start.
@@ -56,9 +57,11 @@ If you double click the file, the script should start.
 
 ### Start Script on Windows
 First, right click on the _config_ folder in the IntelliJ IDE and select _Show in Explorer_.
+
 [[images/setup/ethernet/connect-git-1.png|Git 1]]
 
 Next, right click on _config_ in Explorer and click _Git Bash Here_.
+
 [[images/setup/ethernet/connect-git-2.png|Git 2]]
 
 A Bash terminal will be loaded. At the command prompt, type `./upload-network.sh` and press _Enter_.
@@ -66,6 +69,7 @@ A Bash terminal will be loaded. At the command prompt, type `./upload-network.sh
 [[images/setup/ethernet/connect-git-3.png|Git 3]]
 
 The script will start.
+
 [[images/setup/ethernet/connect-git-4.png|Git 4]]
 
 ### Entering script variables.
@@ -76,6 +80,7 @@ When prompted to enter the Device Name, right click on the _B_ button in Intelli
 [[images/setup/ethernet/network-1.png|Network 1]]
 
 Paste this value into the script and press _Enter_.
+
 [[images/setup/ethernet/network-2.png|Network 2]]
 
 Next, you will be prompted for the _Wireless Network Name_. Enter the name of your network.
@@ -105,12 +110,15 @@ If you enter _Y_, you will be prompted for the device name of the next device yo
 
 ### Changing the settings Manually
 Right click on one of the grey buttons and a popup menu will appear. Select the _Copy SSH hb-xxxxx to clipboard_ menu item. Note that the name of the device may be different. The SSH command has just been pasted to the clipboard.
+
 [[images/setup/ethernet/connect-2.png|Connect PI 2]]
 
 If you are using a Mac, open a terminal window and paste the clipboard to the screen. If you are using Windows, run Git Bash and paste. The command will be pasted on your screen. Note that the numbers after _pi_ will be different.
+
 [[images/setup/ethernet/connect-3.png|Connect PI 3]]
 
 When prompted for a password, enter raspberry. You should then be logged into the device.
+
 [[images/setup/ethernet/connect-4.png|Connect PI 4]]
 
 If you are editing the settings directly, using a screen and keyboard, log in when prompted with username pi and password raspberry.
