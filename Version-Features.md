@@ -2,8 +2,6 @@
 
 **D** = Device. Only specific to Device
 
-**F** = Required in flash
-
 **PD** - Both plugin and Device
 
 # History
