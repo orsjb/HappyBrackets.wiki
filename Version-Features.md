@@ -5,6 +5,11 @@
 **PD** - Both plugin and Device
 
 # History
+## V 2.1.0 (PD)
+Replaced accelerometerSensor and gyroscopeSensor live templates so they generated new AccelerometerListener and GyroscopeListener classes
+Fixed IDE error caused in Menu
+Added update-device scripts to easily allow updating HB.jar to new version
+
 ## V 2.0.3 (PD)
 Added Scale Function utility to sensor to enable simple scaling of sensor values (PD)
 
