@@ -8,4 +8,4 @@ You will be prompted to enter your password. The default password is "raspberry"
 
 You should immediately change your password. Log into the device and call `sudo raspi-config` and select the option to change your password. 
 
-You can also change the WiFi network settings by editing the file /etc/network/interfaces.
+You can also change the WiFi network settings by editing the file /etc/wpa_supplicant/wpa_supplicant.conf
