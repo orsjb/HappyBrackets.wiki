@@ -5,6 +5,13 @@
 **PD** - Both plugin and Device
 
 # History
+## V 2.1.2 (PD)
+Changed network to use etc/wpa_supplicant/wpa_supplicant.conf instead of /etc/network/interfaces
+Added Ram Disk for log. Log now appears in /user/pi/HappyBrackets/ramfs/stdout instead of /user/pi/HappyBrackets/stdout
+Removed network-monitor as it was fatal on latest Raspbian version 
+Added SamplPitchShift example
+
+
 ## V 2.1.0 (PD)
 Replaced accelerometerSensor and gyroscopeSensor live templates so they generated new AccelerometerListener and GyroscopeListener classes
 Fixed IDE error caused in Menu
