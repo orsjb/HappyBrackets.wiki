@@ -6,4 +6,4 @@ Follow the instructions at [Setting Up Your Computer for HappyBrackets](Setting-
 # Setting up your Raspberry Pi(s)
 Follow the instructions at [Setting Up Your Raspberry PI](Setting-Up-Your-Raspberry-PI)
 
-There are video tutorials available of the [HappyBrackets YouTube channel](https://www.youtube.com/channel/UCuUjmEC61tRqbwFXQMz1UXQ)
+There are video tutorials available on the [HappyBrackets YouTube channel](https://www.youtube.com/channel/UCuUjmEC61tRqbwFXQMz1UXQ)
