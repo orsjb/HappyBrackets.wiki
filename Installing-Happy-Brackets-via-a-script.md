@@ -10,8 +10,10 @@ From an existing fresh Linux installation (eg. Raspbian and [NOOBS](https://www.
 
 NOTE: Do not use your only Raspberry Pi SD card as the changes made by the script may interact poorly with whatever custom setup you have for your system. We recommend a separate card to focus only on Happybrackets. The script is designed to interact with a fresh NOOBS system seamlessly. The script will eventually RENAME your Pi's hostname on its first restart. And it may also affect your network settings.  
 
-To setup a pi to automatically connect to a network 'PINet' with password 'happybrackets' get the 'interfaces' file and copy it to /etc/network` using the following commands:
+To setup a pi to automatically connect to a network 'PINet' with password 'happybrackets' get the 'pinet.conf' file and append it to /etc/wpa_supplicant/wpa_supplicant.conf` using the following commands:
 
-`wget --no-check-certificate -N https://raw.githubusercontent.com/orsjb/HappyBrackets/master/DeviceSetup/interfaces`
+`wget --no-check-certificate -N https://raw.githubusercontent.com/orsjb/HappyBrackets/master/DeviceSetup/pinet.conf`
 
-`sudo mv interfaces /etc/network/interfaces`
+`sudo bash -c "cat pinet.conf >> /etc/wpa_supplicant/wpa_supplicant.conf"`
+
+`rm pinet.conf`
