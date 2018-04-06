@@ -45,7 +45,6 @@ If you want to completely overwrite your network settings, create a file called 
   `update_config=1`
 
   `network={`
-
     `ssid="network name"`
 
     `scan_ssid=1`
