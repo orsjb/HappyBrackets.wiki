@@ -43,16 +43,11 @@ If you want to completely overwrite your network settings, create a file called 
   `ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev`
 
   `update_config=1`
-
   `network={`
     `ssid="network name"`
-
     `scan_ssid=1`
-
     `key_mgmt=WPA-PSK`
-
     `psk="network password"`
-
   `}`
 
 Place the SD Card from your Pi into your computer and copy the wpa_supplicant.conf file you just created to it. Eject the disk and put back into your Pi.  When your Pi reboots, the new network settings will be copied to /etc/wpa_supplicant/wpa_supplicant.conf and the file will be removed from the boot directory
