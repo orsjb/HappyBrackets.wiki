@@ -17,3 +17,8 @@ To setup a pi to automatically connect to a network 'PINet' with password 'happy
     sudo bash -c "cat pinet.conf >> /etc/wpa_supplicant/wpa_supplicant.conf"
     
     rm pinet.conf
+
+Alternatively, you can add additional networks to your Pi by typing the following from ssh terminal. Change network name and password to your system
+
+    sudo su
+    wpa_passphrase "network name" "network password" >> /etc/wpa_supplicant/wpa_supplicant.conf
