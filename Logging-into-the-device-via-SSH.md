@@ -38,10 +38,11 @@ You can now remove the plain text version of your password by removing the line 
 
 If you want to completely overwrite your network settings, create a file called wpa_supplicant.conf on your computer that contains the following (replace the network settings with the network that you want to use - for example, your home router)
 
-country=GB
-ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
-update_config=1
+`country=GB`
 
+`ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev`
+
+`update_config=1`
 
 `network={`
 
