@@ -16,7 +16,7 @@ You can also change the WiFi network settings by editing the file /etc/wpa_suppl
 Alternatively, you can add additional networks to your Pi by typing the following from ssh terminal. Change Network ID and password to your system
 
     sudo su
-    wpa_passphrase "testing" "testingPassword" >> /etc/wpa_supplicant/wpa_supplicant.conf
+    wpa_passphrase "network name" "network password" >> /etc/wpa_supplicant/wpa_supplicant.conf
 
 
 This will add the following to  /etc/wpa_supplicant/wpa_supplicant.conf
