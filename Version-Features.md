@@ -5,6 +5,11 @@
 **PD** - Both plugin and Device
 
 # History
+
+## V 2.1.3 (PU
+Added -o UserKnownHostsFile=/dev/null -o StrictHostKeyChecking=no to prevent ssh fingerprint warnings when communicating with device on local network 
+This has also been added to the update jar and send audio scripts
+
 ## V 2.1.2 (PD)
 Changed network to use etc/wpa_supplicant/wpa_supplicant.conf instead of /etc/network/interfaces
 Added Ram Disk for log. Log now appears in /user/pi/HappyBrackets/ramfs/stdout instead of /user/pi/HappyBrackets/stdout
