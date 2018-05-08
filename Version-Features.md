@@ -4,9 +4,22 @@
 
 **PD** - Both plugin and Device
 
+
 # History
 
-## V 2.1.3 (PU
+## V 2.2.1
+Made ramdisk load when running script
+Added Maximum number of lines for log to prevent log sender crashing
+Using version of runtime when installing via script
+Prevented automatic display of controls when downloading new composition with controls
+
+## V 2.2.0 (PU)
+Added Beads 1.04 - Added default hb.ac to constructors in beads. No longer necessary to add hb.ac as a parameter to create bead object
+Added update Developer kit commands
+Added ability for default passwords on Mac for scripts
+
+
+## V 2.1.3 (PU)
 Added -o UserKnownHostsFile=/dev/null -o StrictHostKeyChecking=no to prevent ssh fingerprint warnings when communicating with device on local network 
 This has also been added to the update jar and send audio scripts
 
