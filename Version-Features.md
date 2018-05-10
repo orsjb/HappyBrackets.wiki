@@ -6,11 +6,13 @@
 
 
 # History
-## V 2.3.0 (PU)
+
+## V 2.3.1 (PU)
 Friendly configurable names for devices
 Corrected unable to save location of known_devices 
 Updated to Beads 1.0.5. Added connectTo instead of requiring user to use addInput 
 waveformGenerator.connectTo(gainAmplifier).connectTo(hb.ac.out);
+Added Device parameter to run.sh so we can set mixer
 
 ## V 2.2.2 (PU)
 Automated update scripts.
