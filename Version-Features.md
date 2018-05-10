@@ -6,8 +6,24 @@
 
 
 # History
+## V 2.3.0 (PU)
+Friendly configurable names for devices
+Corrected unable to save location of known_devices 
+Updated to Beads 1.0.5. Added connectTo instead of requiring user to use addInput 
+waveformGenerator.connectTo(gainAmplifier).connectTo(hb.ac.out);
 
-## V 2.2.1
+## V 2.2.2 (PU)
+Automated update scripts.
+Ram disk added to run.sh
+On Mac, no longer required to continue entering password
+Added scripts to upload Jar files
+
+Version numbers added to actual download on page so it is easy to switch versions
+Updated to beads 1.0.4 where it is not necessary to define audio context
+Modified examples to remove hb.ac on all beads
+Make number of audio channels a constant member of new sketch rather than putting in live templates
+
+## V 2.2.1 (PU)
 Made ramdisk load when running script
 Added Maximum number of lines for log to prevent log sender crashing
 Using version of runtime when installing via script
