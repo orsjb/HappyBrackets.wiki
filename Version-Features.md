@@ -6,6 +6,12 @@
 
 
 # History
+## V 2.4.1 (PU)
+Added LSM6DS33 sensor
+Added simulate flag for local virtual PI
+Moved global command to exist under menu
+Removed composition panel
+Added shutdown and reboot to Device menu
 
 ## V 2.3.1 (PU)
 Friendly configurable names for devices
