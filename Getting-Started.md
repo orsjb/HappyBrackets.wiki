@@ -9,4 +9,4 @@ Follow the instructions at [Setting Up Your Raspberry PI](Setting-Up-Your-Raspbe
 
 ***
 
-There are video tutorials available on the [HappyBrackets YouTube channel](https://www.youtube.com/playlist?list=PL5cqHd0DFNFl_EiM3QY08dKNBMjDXnRng)
+There are video tutorials showing you how to set your system up on the [HappyBrackets YouTube channel](https://www.youtube.com/playlist?list=PL5cqHd0DFNFl_EiM3QY08dKNBMjDXnRng)
