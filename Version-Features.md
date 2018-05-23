@@ -6,6 +6,10 @@
 
 
 # History
+## V 2.4.3 (PU)
+Added ability to set run flags from device.config
+Changed Device List to use icons and removed buttons
+
 ## V 2.4.1 (PU)
 Added LSM6DS33 sensor
 Added simulate flag for local virtual PI
