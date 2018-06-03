@@ -38,7 +38,7 @@ Select "User Defined", click "Happy Brackets Project" and then click next
 [[images/create-from-template-select.png|Create project 2]]
 
 Set the name and location of the project. Do not change the base package from examples. Then click "Finish"
-[[create-from-template-name.png|Create project 2]]
+[[images/create-from-template-name.png|Create project 2]]
 
 A new project should be created
 [[images/created-project-from-template.png|Create project 3]]
