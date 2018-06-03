@@ -25,14 +25,14 @@ After opening, you should see the Plugin Displayed on the right and a menu givin
 [[images/project-opened.png|Open Project]]
 
 Now save the project as a template.  From Tools menu, select "Save Project as Template"
-[[save-project-template-1.png|Save As Template 1 Project]]
+[[images/save-project-template-1.png|Save As Template 1 Project]]
 
 When prompted, Enter details to describe the project
-[[save-project-template-2.png|Save As Template 2 Project]]
+[[images/save-project-template-2.png|Save As Template 2 Project]]
 If prompted to overwrite an existing template, press yes.
 
 Close the current project and then create a new project by clicking "Create New Project" from the IntelliJ window.
-[[create-project-1.png|Create project]]
+[[images/create-project-1.png|Create project]]
 
 Select "User Defined", click "Happy Brackets Project" and then click next
 [[create-from-template-select.png|Create project 2]]
