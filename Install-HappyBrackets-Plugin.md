@@ -32,8 +32,16 @@ When prompted, Enter details to describe the project
 If prompted to overwrite an existing template, press yes.
 
 Close the current project and then create a new project by clicking "Create New Project" from the IntelliJ window.
-
 [[create-project-1.png|Create project]]
+
+Select "User Defined", click "Happy Brackets Project" and then click next
+[[create-from-template-select.png|Create project 2]]
+
+Set the name and location of the project. Do not change the base package from examples. Then click "Finish"
+[[create-from-template-name.png|Create project 2]]
+
+A new project should be created
+[[created-project-from-template.png|Create project 3]]
 
 
 ***
