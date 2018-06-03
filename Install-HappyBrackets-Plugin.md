@@ -24,6 +24,18 @@ From IntelliJ File menu, go to the folder called HappyBrackets Project and press
 After opening, you should see the Plugin Displayed on the right and a menu giving you access to the examples
 [[images/project-opened.png|Open Project]]
 
+Now save the project as a template.  From Tools menu, select "Save Project as Template"
+[[save-project-template-1.png|Save As Template 1 Project]]
+
+When prompted, Enter details to describe the project
+[[save-project-template-2.png|Save As Template 2 Project]]
+If prompted to overwrite an existing template, press yes.
+
+Close the current project and then create a new project by clicking "Create New Project" from the IntelliJ window.
+
+[[create-project-1.png|Create project]]
+
+
 ***
 
 [<< Previous](Install-IntelliJ-IDEA) [Next >>](Setting-Up-Your-Raspberry-PI)
