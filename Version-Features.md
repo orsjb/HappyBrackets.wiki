@@ -6,6 +6,23 @@
 
 
 # History
+## V 2.5.7 (PU)
+Enabled Specific config file in run parameters
+Made device do 6 Beeps when not finding valid config instead of crashing program
+Prevent broadcast starting with invalid config
+Made keep_alive_time of zero disable notify all controllers thread
+Made default keep_alive_time zero
+Made device control screen display Friendly name
+Corrected Boolean values being converted from OSC for DynamiControls
+Corrected Audio Path and devices default paths
+Added known_devices support from within project
+Used specific dynamic controls to remove clutter from dynamic controls
+dded Config file per device named after Hostname. These are startup parameters
+Added Abstract Dynamic Controls t make it easier and less cluttered to create dynamic controls
+Added functions to calculate required Midi note based on scale index, base note and index (beads 2.0.1.0)
+Added function to calculate shift frequency based on the number of semitones (beads 2.0.1.0)
+Added warning if unable to send class on context menu
+
 ## V 2.4.5 (PU)
 Enabled setting of synchroniser port to zero to disable it
 Added pages for log display
