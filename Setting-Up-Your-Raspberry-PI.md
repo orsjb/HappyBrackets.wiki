@@ -163,4 +163,7 @@ NOTE ABOUT PHONES: If you are using an Android phone to connect to your Pi using
 [<< Previous](Install-HappyBrackets-Plugin)
 
 See also
+
+[Setting up your Pi via a script](Installing-Happy-Brackets-via-a-script)
+
 [Setting up your computer](Setting-Up-Your-Computer-for-HappyBrackets)
