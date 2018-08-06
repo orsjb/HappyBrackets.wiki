@@ -16,10 +16,24 @@ Restart IntelliJ. More detailed installation and usage instructions are [here](U
 
 [[images/setup/intellij/plugin-4.png|Intellij Configure Plugin 4]]
 
-## Open HappyBbackets Project
-From IntelliJ File menu, go to the folder called HappyBrackets Project and press Open. DO NOT select HappyBrackets Project.iml.
+## Create a new HappyBrackets Project
+From IntelliJ welcome screen, select create new project
 
-[[images/open-project.png|Open Project]]
+[[images/new-project-1.png|Create New Project]]
+
+Select Happy Brackets as the project type and click Next
+
+[[images/new-project-2.png|Select New Project Type]]
+
+Select a name for your new project
+
+[[images/new-project-3.png|Set Project Location]]
+
+
+
+When the project opens, you may need to force the Project and Happy Brackets tool windows to display.
+[[images/new-project-4.png|Display Project tool windows]]
+[[images/new-project-5.png|Display HappyBrackets tool windows]]
 
 After opening, you should see the Plugin Displayed on the right and a menu giving you access to the examples
 [[images/project-opened.png|Open Project]]
