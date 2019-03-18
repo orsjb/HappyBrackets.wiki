@@ -7,6 +7,10 @@ If you see something like "java version "1.8.0_91"" returned then you're good (d
 
 If not head to the [Oracle JDK8 download page](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) and follow the installation instructions.
 
+On a linux debian system, go
+`sudo apt-get update`
+`sudo apt install openjdk-8-jre-headless`
+
 ***
 
 
