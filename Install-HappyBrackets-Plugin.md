@@ -9,6 +9,10 @@ Select _Plugins_ from the _Configure_ dropdown
 Click _Install plugin from disk_
 [[images/setup/intellij/plugin-2.png|Intellij Configure Plugin 2]]
 
+On a Linux machine, it may look like this.
+[[images/setup/intellij/linux-plugin.png|Intellij Configure Linux Plugin]]
+
+
 Select the file "HappyBrackets_IntelliJ_Plugin.zip" from within the HappyBrackets Developer Kit folder, and then click _OK_. 
 [[images/setup/intellij/plugin-3.png|Intellij Configure Plugin 3]]
 
