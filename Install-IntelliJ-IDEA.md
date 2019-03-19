@@ -3,7 +3,14 @@ After setting up the Java 8 SDK, you need to install IntelliJ IDEA. This is the 
 
 Download and install [IntelliJ IDEA](https://www.jetbrains.com/idea/).  When you get to the download page, select the Free Community version
 
-[[images/setup/intellij/download-intellij.png|Intellij IDEA Download Page]]
+[[images/setup/intellij/download-intellij.png|IntelliJ IDEA Download Page]]
+
+For a Linux machine, you will probably have to download the archive and extract to your desktop. You can run from a terminal from the bin directory. 
+
+[[images/setup/intellij/linux-intellij-1.png|Intellij IDEA bin directory]]
+
+Alternatively, you can make desktop file so you can just run from the mouse. Point the target in your desktop file to the `idea.sh` in the IntelliJ bin folder
+[[images/setup/intellij/linux-intellij-2.png|Desktop File]]
 
 ## Configure IntelliJ IDEA
 The IntelliJ package needs to be configured before you can develop on it. This involves two steps. First, you need to configure IntelliJ to work with the Java Development Kit. Second, you need to install the HappyBrackets Plugin.
