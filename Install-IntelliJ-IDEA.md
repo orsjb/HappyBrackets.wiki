@@ -31,11 +31,12 @@ Select _JDK_ option
 Navigate to the path where the SDK is installed.
 [[images/setup/intellij/mac-java-SDK-2.png|Intellij Configure JDK 5]]
 
-On a linux machine, it may be in `/usr/lib/jvm`
-
-
 on a windows machine, it may look like this.
 [[images/setup/intellij/jdk-5.png|Intellij Configure PC JDK 5]]
+
+
+on a Linux machine, point it to where you downloaded the JDK
+[[images/setup/intellij/linux-java-sdk.png|Intellij Configure Linux JDK 5]]
 
 After selecting the folder, click the _Apply_ button, followed by _OK_.
 [[images/setup/intellij/mac-java-SDK-3.png|Intellij Configure JDK 6]]
