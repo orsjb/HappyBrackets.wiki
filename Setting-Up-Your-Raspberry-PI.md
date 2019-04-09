@@ -20,7 +20,7 @@ WARNING! Make sure you are flashing the SD Card and not a hard drive on your com
 Your network settings will be automatically set to SSID: 'PINet' and password 'happybrackets'. See Option 2 of Connecting to the Network, below. You will not be able to edit these settings until you connect to the raspberry pi over ethernet or plug in a keyboard and monitor. 
 
 
-You can change the WiFi network settings by following the insytructions at [[Configuring-Wifi]].
+You can change the WiFi network settings by following the instructions at [[Configuring-Wifi]].
 
 Alternatively, you could just create this network configuration on your phone (personal hotspot) or on a regular WiFi router by changing the WiFi network settings. The devices will then all connect to this network automatically if the SSID is "PINet" with password "happybrackets". 
 
