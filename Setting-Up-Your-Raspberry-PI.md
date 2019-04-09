@@ -8,6 +8,8 @@ There are two parts to setting up your Raspberry Pi:
 ### Download Raspberry PI Image
 Download our ready made [HappyBrackets PI Disk Image](http://www.happybrackets.net/downloads/happy-brackets-image.php)
 
+Note. If you are using the Mini HifiBerry or one of the UNSW PiHats, you can download [HappyBrackets Pi Image for Mini HifiBerry image](http://www.happybrackets.net/downloads/happy-brackets-hifi-image.php). There are also instructions on how to configure HifiBerry manually at this link. [[Configuring-the-HifiBerry]].
+
 There is no need to unzip the file. Etcher works best with the zip file.
 
 ### Flash the Image to SD card
@@ -17,10 +19,8 @@ Insert your SD Card into your computer, select the image file that you downloade
 
 WARNING! Make sure you are flashing the SD Card and not a hard drive on your computer
  
-Your network settings will be automatically set to SSID: 'PINet' and password 'happybrackets'. See Option 2 of Connecting to the Network, below. You will not be able to edit these settings until you connect to the raspberry pi over ethernet or plug in a keyboard and monitor. 
+Your network settings will be automatically set to SSID: 'PINet' and password 'happybrackets'. See [[Configuring-Wifi]] for instructions on how to configure your Pi for your WiFi network. Otherwise, you will not be able to edit these settings until you connect to the raspberry pi over ethernet or plug in a keyboard and monitor. 
 
-
-You can change the WiFi network settings by following the instructions at [[Configuring-Wifi]].
 
 Alternatively, you could just create this network configuration on your phone (personal hotspot) or on a regular WiFi router by changing the WiFi network settings. The devices will then all connect to this network automatically if the SSID is "PINet" with password "happybrackets". 
 
