@@ -6,7 +6,7 @@ There are two parts to setting up your Raspberry Pi:
 
 ## Install software by flashing entire SD Card image
 ### Download Raspberry PI Image
-Download our ready made [HappyBrackets PI Disk Image](http://www.happybrackets.net/downloads/happy-brackets-image.php)
+Download our ready made [HappyBrackets PI Disk Image](http://www.happybrackets.net/downloads/happy-brackets-image.php). If you want to install a different version of Linux, see [Setting up your Pi via a script](Installing-Happy-Brackets-via-a-script).
 
 Note. If you are using the Mini HifiBerry or one of the UNSW PiHats, you can download [HappyBrackets Pi Image for Mini HifiBerry image](http://www.happybrackets.net/downloads/happy-brackets-hifi-image.php). There are also instructions on how to configure HifiBerry manually at this link. [[Configuring-the-HifiBerry]].
 
