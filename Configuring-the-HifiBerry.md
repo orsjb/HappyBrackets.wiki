@@ -8,3 +8,7 @@ Comment out the line `dtparam=audio=on` by placing a `#` character in front of i
     dtoverlay=hifiberry-dac
 
 Reboot your device by typing `sudo reboot`.  When your Pi restarts, you should hear three beeps come from the speakers connected to the HifiBerry
+
+Various HifiBerry devices have different parameters for the `/boot/config` file. See the following URL
+
+[https://www.hifiberry.com/build/documentation/configuring-linux-3-18-x/](https://www.hifiberry.com/build/documentation/configuring-linux-3-18-x/)
