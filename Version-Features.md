@@ -8,12 +8,12 @@
 # History
 ## 4.0.2.0 (PD)
 Corrected OSCBundles not loading
-#4.0.1.1
+#4.0.1.1n(PD)
 Modified Buddy Controls so they are a single entity
 Added DynamicControl display type
 Corrected File Sending from root directory failing
 
-#4.0.0.0
+#4.0.0.0 (PD)
 Added ability to send files from right click
 
 ## V 2.5.7 (PU)
