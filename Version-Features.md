@@ -6,6 +6,16 @@
 
 
 # History
+## 4.0.2.0 (PD)
+Corrected OSCBundles not loading
+#4.0.1.1
+Modified Buddy Controls so they are a single entity
+Added DynamicControl display type
+Corrected File Sending from root directory failing
+
+#4.0.0.0
+Added ability to send files from right click
+
 ## V 2.5.7 (PU)
 Enabled Specific config file in run parameters
 Made device do 6 Beeps when not finding valid config instead of crashing program
