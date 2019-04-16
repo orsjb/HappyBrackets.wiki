@@ -6,6 +6,8 @@
 
 
 # History
+## 4.0.2.1
+Changed parameter of OSCUdpSender so it could take an OSCPacket, which means it can also send bundles
 ## 4.0.2.0 (PD)
 Corrected OSCBundles not loading
 #4.0.1.1n(PD)
