@@ -6,6 +6,13 @@
 
 
 # History
+4.0.3.0 (PD)
+Removed HBReset from default sketch. 
+Removed composition reset from default sketch
+Removed number channels
+Added HB.getAudioOutput and HB.getNumOutputChans so we can remove NUM_AUDIO_CHANNELS from default sketch
+Added sendClassLoaded message from HB and removed load from default sketch
+
 ## 4.0.2.1
 Changed parameter of OSCUdpSender so it could take an OSCPacket, which means it can also send bundles
 ## 4.0.2.0 (PD)
