@@ -5,7 +5,11 @@
 **PD** - Both plugin and Device
 
 
-# History
+# History (P)
+4.0.4.0
+Copied file permissions of files being transferred
+Added chown to pi on reboot on HappyBrackets folder
+
 4.0.3.0 (PD)
 Removed HBReset from default sketch. 
 Removed composition reset from default sketch
