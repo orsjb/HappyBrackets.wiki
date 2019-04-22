@@ -5,8 +5,12 @@
 **PD** - Both plugin and Device
 
 
-# History (P)
-4.0.4.0
+# History 
+4.0.4.3 (PD)
+Enabled simulator to run in a path where the project has a space in it
+Suppressed caught exception in log sender
+
+4.0.4.0(P)
 Copied file permissions of files being transferred
 Added chown to pi on reboot on HappyBrackets folder
 
