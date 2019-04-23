@@ -5,7 +5,12 @@
 **PD** - Both plugin and Device
 
 
-# History 
+# History
+4.1.0.0 (PD)
+Corrected misspelling of getFrequency in WaveModule. Deprecated setFequency
+Corrected Y value of accelerometer sensor from not triggering event
+Disabled creation of new HappyBrackets project if another project is open
+ 
 4.0.4.3 (PD)
 Enabled simulator to run in a path where the project has a space in it
 Suppressed caught exception in log sender
