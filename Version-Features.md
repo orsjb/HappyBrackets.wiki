@@ -6,6 +6,11 @@
 
 
 # History
+4.1.1.0
+Added Smart detection of local simulator files
+Moved device-specific config files to config dir under device
+Made default number of channels 2 
+
 4.1.0.0 (PD)
 Corrected misspelling of getFrequency in WaveModule. Deprecated setFequency
 Corrected Y value of accelerometer sensor from not triggering event
