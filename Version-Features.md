@@ -10,6 +10,7 @@
 Added Smart detection of local simulator files
 Moved device-specific config files to config dir under device
 Made default number of channels 2 
+Moved Dynamic Control messages with zero execution time from scheduler to live
 
 4.1.0.0 (PD)
 Corrected misspelling of getFrequency in WaveModule. Deprecated setFequency
