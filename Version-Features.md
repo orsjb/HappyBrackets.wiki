@@ -5,7 +5,11 @@
 **PD** - Both plugin and Device
 
 
-# History
+# History (P)
+4.1.2.0
+Corrected examples menu displaying for some projects
+Added PI Hat GPIO examples
+
 4.1.1.0
 Added Smart detection of local simulator files
 Moved device-specific config files to config dir under device
