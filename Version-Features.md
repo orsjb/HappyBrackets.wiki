@@ -5,12 +5,12 @@
 **PD** - Both plugin and Device
 
 
-# History (P)
-4.1.2.0
+# History 
+4.1.2.0 (P)
 Corrected examples menu displaying for some projects
 Added PI Hat GPIO examples
 
-4.1.1.0
+4.1.1.0 (PD)
 Added Smart detection of local simulator files
 Moved device-specific config files to config dir under device
 Made default number of channels 2 
