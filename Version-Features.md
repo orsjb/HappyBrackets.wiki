@@ -6,6 +6,10 @@
 
 
 # History 
+4.2.0 (PD)
+Added Registered variables for volatile variables that do not get cleared on reset
+Added DataSmoother in Sensor packahe
+
 4.1.2.0 (P)
 Corrected examples menu displaying for some projects
 Added PI Hat GPIO examples
