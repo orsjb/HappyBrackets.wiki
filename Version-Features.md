@@ -8,7 +8,8 @@
 # History 
 4.2.0 (PD)
 Added Registered variables for volatile variables that do not get cleared on reset
-Added DataSmoother in Sensor packahe
+Added DataSmoother in Sensor package
+Modified Live Templates so they use HB.HBInstance instead of local variable hb
 
 4.1.2.0 (P)
 Corrected examples menu displaying for some projects
