@@ -6,7 +6,11 @@
 
 
 # History 
-4.2.0 (PD)
+4.3.0.0 (PD)
+Corrected sending files to multiple devices failing on some devices due to a race condition.
+Added getSendingController to HB to enable 
+
+4.2.0.0 (PD)
 Added Registered variables for volatile variables that do not get cleared on reset
 Added DataSmoother in Sensor package
 Modified Live Templates so they use HB.HBInstance instead of local variable hb
