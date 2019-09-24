@@ -6,6 +6,12 @@
 
 
 # History 
+#unreleased
+Modified hellopython.py so it will also run in python v 3
+Modified Float Controls so they are double values instead of floats. This was due to the control event displaying a double
+Added CustomClassControl messages to send whole classes
+
+
 4.3.0.0 (PD)
 Corrected sending files to multiple devices failing on some devices due to a race condition.
 Added getSendingController to HB to enable 
