@@ -10,7 +10,7 @@
 Modified hellopython.py so it will also run in python v 3
 Modified Float Controls so they are double values instead of floats. This was due to the control event displaying a double
 Added CustomClassControl messages to send whole classes
-
+Enabled sending of entire HappyBrackets folder in device to be sent via menu
 
 4.3.0.0 (PD)
 Corrected sending files to multiple devices failing on some devices due to a race condition.
