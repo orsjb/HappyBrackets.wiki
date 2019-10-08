@@ -6,7 +6,10 @@
 
 
 # History 
-#unreleased
+4.5.3.1 (PD)
+Added Target Control Messages
+
+4.5.0.0 (PD)
 Modified hellopython.py so it will also run in python v 3
 Modified Float Controls so they are double values instead of floats. This was due to the control event displaying a double
 Added CustomClassControl messages to send whole classes
