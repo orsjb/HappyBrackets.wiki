@@ -5,6 +5,9 @@
 **PD** - Both plugin and Device
 
 
+#unreleased
+Added DeviceConnectedEventListener to detect when new Device is added to network.
+
 # History 
 4.5.3.1 (PD)
 Added Target Control Messages
