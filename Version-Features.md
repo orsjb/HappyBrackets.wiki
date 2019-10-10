@@ -5,7 +5,7 @@
 **PD** - Both plugin and Device
 
 
-#unreleased
+4.5.3.2 (PD)
 Added DeviceConnectedEventListener to detect when new Device is added to network.
 
 # History 
