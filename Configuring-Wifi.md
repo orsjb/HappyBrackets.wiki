@@ -1,7 +1,21 @@
 
 ### Changing the WiFi configuration
 You can change the WiFi configuration by copying a file directly to your SD card or by first connecting via SSH.
- 
+
+### Default Configuration
+The HappyBrackets prebuilt images are configured to connect to a router with an SSID of _PINet_ and a password of  _happybrackets_. This is shown as follows:
+
+    country=GB
+    ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
+    update_config=1
+    network={
+      ssid="PINet"
+      scan_ssid=1
+      key_mgmt=WPA-PSK
+      psk="happybrackets"
+    }
+
+
 ### Changing WiFi by writing to the SD Card
 The easiest way to set WiFi on your Pi when first flashing is to firs create a file called wpa_supplicant.conf on your computer that contains the following (replace the network settings with the network that you want to use - for example, your home router)
 
