@@ -4,6 +4,14 @@
 
 **PD** - Both plugin and Device
 
+4.6.0.0 (PD)
+Corrected adjusting of scheduler time
+Removed unnecessary TCP Broken pipe message when reloading device
+Corrected network scheduled messages
+Enabled defining nanosecond scheduled time for network messages
+Corrected setSchedulerTime call
+Added scheduledTimeParameter to dynamic IntegerControl, TextControl, TriggerControl, FloatControl and ClassObjectControl 
+Added redundancy to account for lost messages caused by UDP unreliability
 
 4.5.3.2 (PD)
 Added DeviceConnectedEventListener to detect when new Device is added to network.
