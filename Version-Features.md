@@ -4,6 +4,8 @@
 
 **PD** - Both plugin and Device
 
+# History 
+
 4.6.0.0 (PD)
 Corrected adjusting of scheduler time
 Removed unnecessary TCP Broken pipe message when reloading device
@@ -16,7 +18,6 @@ Added redundancy to account for lost messages caused by UDP unreliability
 4.5.3.2 (PD)
 Added DeviceConnectedEventListener to detect when new Device is added to network.
 
-# History 
 4.5.3.1 (PD)
 Added Target Control Messages
 
