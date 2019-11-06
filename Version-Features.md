@@ -5,6 +5,11 @@
 **PD** - Both plugin and Device
 
 # History 
+4.7.0.0 (PD)
+Added static function HB.sendStatus so it can be called in a function
+Added Schedule examples
+Prevented clocks from locking up when moving scheduler large amounts forward
+Added ScheduleAdjustmentListener to notify when the schedule has completed a reschedule
 
 4.6.0.0 (PD)
 Corrected adjusting of scheduler time
