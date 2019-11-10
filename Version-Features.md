@@ -6,6 +6,9 @@
 
 # History 
 
+#uncommitted
+Removed disabling of ControlSenders by default
+
 4.7.1.0 (D)
 Corrected scheduled DynamicControl mirrors from executing immediately
 
