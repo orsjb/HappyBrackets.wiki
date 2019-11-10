@@ -5,6 +5,10 @@
 **PD** - Both plugin and Device
 
 # History 
+
+4.7.1.0 (D)
+Corrected scheduled DynamicControl mirrors from executing immediately
+
 4.7.0.0 (PD)
 Added static function HB.sendStatus so it can be called in a function
 Added Schedule examples
