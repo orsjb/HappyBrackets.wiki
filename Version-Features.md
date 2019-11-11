@@ -6,7 +6,8 @@
 
 # History 
 
-#uncommitted
+4.7.2.1
+Added Documentation for DynamicControls
 Removed disabling of ControlSenders by default
 
 4.7.1.0 (D)
