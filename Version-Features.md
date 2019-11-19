@@ -6,7 +6,17 @@
 
 # History 
 
-4.7.2.1
+4.7.3.0 (PD)
+Added automatic shutdown of the simulator from project
+Deleted example class files from startup directory
+Read back the gain of the device so slider displays current  device gain
+Removed superfluous sensor warnings
+Detected local simulator by hostname
+made access to Network via Thread to prevent GUI Lockup
+Removed Simulator from device list after killing it
+Refined OSCSend example
+
+4.7.2.1 (PD)
 Added Documentation for DynamicControls
 Removed disabling of ControlSenders by default
 
