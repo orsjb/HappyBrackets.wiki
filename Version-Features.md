@@ -6,6 +6,9 @@
 
 # History 
 
+4.7.4.0 (PD)
+Blinked onboard LED when clicking the ping
+
 4.7.3.0 (PD)
 Added automatic shutdown of the simulator from project
 Deleted example class files from startup directory
