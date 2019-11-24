@@ -5,6 +5,9 @@
 **PD** - Both plugin and Device
 
 # History 
+4.8.0.0 (PD)
+Modified WaveModule and and SamplePlayer so they can be added directly to a KillTrigger
+Updated Documentation
 
 4.7.4.0 (PD)
 Blinked onboard LED when clicking the ping
