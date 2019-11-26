@@ -4,7 +4,13 @@
 
 **PD** - Both plugin and Device
 
+
 # History 
+4.8.0.2 (PD)
+Refined Documentation.
+Added note to close and re-open project when doing update
+Made setControlScope available within generalisation
+
 4.8.0.0 (PD)
 Modified WaveModule and and SamplePlayer so they can be added directly to a KillTrigger
 Updated Documentation
