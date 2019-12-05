@@ -6,6 +6,10 @@
 
 
 # History 
+4.8.1.1 (D)
+4.8.1.1
+Added additional variable testing on startup to prevent unnecessary warnings to log
+
 4.8.1.0 (P)
 Added Capture Manu to take a snapshot of the project
 Made Sending of classes run in a separate thread to stop unresponsiveness of sending to lots of devices
