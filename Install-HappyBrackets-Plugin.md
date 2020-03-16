@@ -16,9 +16,11 @@ On a Linux machine, it may look like this.
 Select the file "HappyBrackets_IntelliJ_Plugin.zip" from within the HappyBrackets Developer Kit folder, and then click _OK_. 
 [[images/setup/intellij/plugin-3.png|Intellij Configure Plugin 3]]
 
-Restart IntelliJ. More detailed installation and usage instructions are [here](Using-the-HappyBrackets-IntelliJ-Plugin).
-
+Click on the _OK_ button.
 [[images/setup/intellij/plugin-4.png|Intellij Configure Plugin 4]]
+
+Restart IntelliJ. More detailed installation and usage instructions are [here](Using-the-HappyBrackets-IntelliJ-Plugin).
+[[images/setup/intellij/plugin-5.png|Intellij Configure Plugin 5]]
 
 ## Create a new HappyBrackets Project
 From IntelliJ welcome screen, select create new project
