@@ -6,6 +6,12 @@
 
 
 # History 
+4.10.0.0 (PD)
+Removed JavaFX code from within HB jar so it would run in newer versions of Java when required
+Removed device configuration as a JSON file to allow it to run in newere version of Java
+Removed Simulator displays when debugging inside IDE
+Changed WaveformVisualiser to use AWT instead of JavaFX so it would display on all machines
+
 4.8.1.1 (D)
 4.8.1.1
 Added additional variable testing on startup to prevent unnecessary warnings to log
