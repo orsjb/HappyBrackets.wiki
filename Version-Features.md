@@ -6,6 +6,12 @@
 
 
 # History 
+4.10.7.0 (PD)
+Added Ping All function to test whether devices are synchronised
+
+4.10.1.0 (P)
+Added WaveformVisualizer to Debug inside IDE
+
 4.10.0.0 (PD)
 Removed JavaFX code from within HB jar so it would run in newer versions of Java when required
 Removed device configuration as a JSON file to allow it to run in newere version of Java
