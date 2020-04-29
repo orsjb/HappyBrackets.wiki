@@ -5,7 +5,7 @@
 **PD** - Both plugin and Device
 
 # History 
-4.11.0.1 (PD)
+## 4.11.0.1 (PD)
 Added ability for a common configuration file in IDE
 
 Added ability to generate common config and device specific config inside project
@@ -17,13 +17,13 @@ Added ability to display configuration files, jar files and class files on devic
 Corrected sending files in deep subfolders failing to create directories
 
 
-4.10.7.0 (PD)
+## 4.10.7.0 (PD)
 Added Ping All function to test whether devices are synchronised
 
-4.10.1.0 (P)
+## 4.10.1.0 (P)
 Added WaveformVisualizer to Debug inside IDE
 
-4.10.0.0 (PD)
+## 4.10.0.0 (PD)
 Removed JavaFX code from within HB jar so it would run in newer versions of Java when required
 Removed device configuration as a JSON file to allow it to run in newere version of Java
 Removed Simulator displays when debugging inside IDE
