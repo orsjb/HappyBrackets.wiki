@@ -7,9 +7,13 @@
 # History 
 4.11.0.1 (PD)
 Added ability for a common configuration file in IDE
+
 Added ability to generate common config and device specific config inside project
+
 Added ability to send config files to device
+
 Added ability to display configuration files, jar files and class files on device and ability to erase them
+
 Corrected sending files in deep subfolders failing to create directories
 
 
