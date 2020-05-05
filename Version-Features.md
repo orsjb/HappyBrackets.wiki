@@ -6,7 +6,7 @@
 
 # History 
 ## 4.11.1.0 (PD)
-Corrected Multiple identical Global Boolean controls on the same device failing to all operate together when receiving a message from teh network
+Corrected Multiple identical Global Boolean controls on the same device failing to all operate together when receiving a message from the network
 
 ## 4.11.0.1 (PD)
 Added ability for a common configuration file in IDE
