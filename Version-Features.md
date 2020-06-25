@@ -4,7 +4,15 @@
 
 **PD** - Both plugin and Device
 
+
 # History 
+##4.12.4.1 (PD)
+Corrected Buddies not being displayed correctly when Display Windows has been opened before.
+Modified Buddies so the slider and textbox are contained in a VBox
+
+##4.12.3.0 (PD)
+Modified the display of Dynamic Controls so changing the display type is done by function setDisplayRange instead of having separate Buddy, Sliders and senders. 
+
 ## 4.11.1.0 (PD)
 Corrected Multiple identical Global Boolean controls on the same device failing to all operate together when receiving a message from the network
 
