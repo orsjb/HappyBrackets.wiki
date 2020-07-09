@@ -6,22 +6,22 @@
 
 
 # History 
-##4.13.2.1 (PD)
+## 4.13.2.1 (PD)
 Exposed PolyLimit and added example
 renamed liveTemplate for basicWavePlayer (now basicWaveModule) and basicSamplePlayer (now basicSampleModule) and updated all examples to show as this
 
 
-##4.13.1.0 (PD)
+## 4.13.1.0 (PD)
 Added startTime option for clock
 
-##4.13.0.0 (PD)
+## 4.13.0.0 (PD)
 Deprecated old runAtTime code and replaced with scheduler version
 
-##4.12.4.1 (PD)
+## 4.12.4.1 (PD)
 Corrected Buddies not being displayed correctly when Display Windows has been opened before.
 Modified Buddies so the slider and textbox are contained in a VBox
 
-##4.12.3.0 (PD)
+## 4.12.3.0 (PD)
 Modified the display of Dynamic Controls so changing the display type is done by function setDisplayRange instead of having separate Buddy, Sliders and senders. 
 
 ## 4.11.1.0 (PD)
