@@ -6,6 +6,11 @@
 
 
 # History 
+
+## 4.13.3.0 (PD)
+Enabled plugin to receive alive messages when advertise disabled
+Enabled ability to set device alive time
+
 ## 4.13.2.1 (PD)
 Exposed PolyLimit and added example
 renamed liveTemplate for basicWavePlayer (now basicWaveModule) and basicSamplePlayer (now basicSampleModule) and updated all examples to show as this
