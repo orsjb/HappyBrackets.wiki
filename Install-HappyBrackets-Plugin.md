@@ -1,6 +1,6 @@
 ## Download HappyBrackets HappyBrackets Developer Kit
 
-Download the [HappyBrackets Developer Kit](https://www.happybrackets.net/downloads/happy-brackets-sdk.php), unzip it, and put it somewhere permanent (e.g., in your Home folder or Documents folder). This contains the HappyBrackets plugin, an IntelliJ project containing examples, and a mirror of the project folder stored on the client devices. The  current version is available [HappyBrackets Developer Kit version](https://www.happybrackets.net/downloads/happy-brackets-sdk.php?version)
+Download the [HappyBrackets Developer Kit](https://www.happybrackets.net/downloads/happy-brackets-sdk.php), unzip it, and put it somewhere permanent (e.g., in your Home folder or Documents folder). This contains the HappyBrackets plugin, an IntelliJ project containing examples, and a mirror of the project folder stored on the client devices. 
 
 ## Configure HappyBrackets IntelliJ Plugin
 Select _Plugins_ from the _Configure_ dropdown
